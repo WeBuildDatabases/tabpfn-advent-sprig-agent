@@ -1,0 +1,116 @@
+[
+ {
+  "q": "Will Lanxton be adopted before Christmas?",
+  "f": "Sonoma County shelter, 11 Dec 2026",
+  "ok": "predict",
+  "j": "predict",
+  "jc": 0.93,
+  "jp": {
+   "lookup": 0.01,
+   "predict": 0.95,
+   "clarify": 0.01,
+   "missing": 0.03
+  },
+  "jm": 174,
+  "c": "predict",
+  "cm": 1101,
+  "cr": "Lanxton matches exactly one animal that is still in care with no outcome yet, and Christmas (2026-12-25) is after the data's last date of 2026-12-11, so whether it will be adopted by then is a future outcome that can be learned from the table's historical intake and outcome data.",
+  "by": "jev",
+  "state": "File sonoma_2026.csv: 34933 rows. The data runs through 2026-12-11, which is today.\nColumns: name (object), type (object), breed (object), color (object), sex (object), size (object), date_of_birth (object), impound_number (object), kennel_number (object), animal_id (object), intake_date (object), outcome_date (object), days_in_shelter (int64), intake_type (object), intake_subtype (object), outcome_type (object), outcome_subtype (object), intake_condition (object), outcome_condition (object), intake_jurisdiction (object), outcome_jurisdiction (object), zip_code (float64), location (object), intake_total (int64)\n'Lanxton' matches 1 animal(s); 1 still in care with no outcome yet.\nDate check: 'Christmas' means 2026-12-25, which is after the data's last date."
+ },
+ {
+  "q": "How many animals were adopted in November 2026?",
+  "f": "Sonoma County shelter, 11 Dec 2026",
+  "ok": "lookup",
+  "j": "lookup",
+  "jc": 0.93,
+  "jp": {
+   "lookup": 0.95,
+   "predict": 0.0,
+   "clarify": 0.04,
+   "missing": 0.01
+  },
+  "jm": 140,
+  "c": "lookup",
+  "cm": 1101,
+  "cr": "November 2026 falls entirely before the data's last date of 2026-12-11, so the number of adoptions can be counted from rows where outcome_type is adoption and outcome_date is in that month.",
+  "by": "jev",
+  "state": "File sonoma_2026.csv: 34933 rows. The data runs through 2026-12-11, which is today.\nColumns: name (object), type (object), breed (object), color (object), sex (object), size (object), date_of_birth (object), impound_number (object), kennel_number (object), animal_id (object), intake_date (object), outcome_date (object), days_in_shelter (int64), intake_type (object), intake_subtype (object), outcome_type (object), outcome_subtype (object), intake_condition (object), outcome_condition (object), intake_jurisdiction (object), outcome_jurisdiction (object), zip_code (float64), location (object), intake_total (int64)\nDate check: 'November 2026' means 2026-11 (whole month), which is before the data's last date."
+ },
+ {
+  "q": "A410735's adoption chances?",
+  "f": "Sonoma County shelter, 11 Dec 2026",
+  "ok": "predict",
+  "j": "predict",
+  "jc": 0.56,
+  "jp": {
+   "lookup": 0.09,
+   "predict": 0.67,
+   "clarify": 0.18,
+   "missing": 0.06
+  },
+  "jm": 168,
+  "c": "predict",
+  "cm": 3133,
+  "cr": "Animal A410735 matches a row in the table, and 'adoption chances' asks for the likelihood of an outcome that is not yet known, which can be learned from the shelter's history of past outcomes.",
+  "by": "claude",
+  "state": "File sonoma_2026.csv: 34933 rows. The data runs through 2026-12-11, which is today.\nColumns: name (object), type (object), breed (object), color (object), sex (object), size (object), date_of_birth (object), impound_number (object), kennel_number (object), animal_id (object), intake_date (object), outcome_date (object), days_in_shelter (int64), intake_type (object), intake_subtype (object), outcome_type (object), outcome_subtype (object), intake_condition (object), outcome_condition (object), intake_jurisdiction (object), outcome_jurisdiction (object), zip_code (float64), location (object), intake_total (int64)\nAnimal ID A410735: found."
+ },
+ {
+  "q": "Was Lanxton adopted in November?",
+  "f": "Sonoma County shelter, 11 Dec 2026",
+  "ok": "lookup",
+  "j": "lookup",
+  "jc": 0.37,
+  "jp": {
+   "lookup": 0.53,
+   "predict": 0.45,
+   "clarify": 0.01,
+   "missing": 0.01
+  },
+  "jm": 153,
+  "c": "lookup",
+  "cm": 2366,
+  "cr": "November 2026 is already past (data runs through 2026-12-11), and Lanxton is the only match and has no outcome recorded, so the table itself shows it was not adopted in November.",
+  "by": "claude",
+  "state": "File sonoma_2026.csv: 34933 rows. The data runs through 2026-12-11, which is today.\nColumns: name (object), type (object), breed (object), color (object), sex (object), size (object), date_of_birth (object), impound_number (object), kennel_number (object), animal_id (object), intake_date (object), outcome_date (object), days_in_shelter (int64), intake_type (object), intake_subtype (object), outcome_type (object), outcome_subtype (object), intake_condition (object), outcome_condition (object), intake_jurisdiction (object), outcome_jurisdiction (object), zip_code (float64), location (object), intake_total (int64)\n'Lanxton' matches 1 animal(s); 1 still in care with no outcome yet."
+ },
+ {
+  "q": "Will Luna be adopted soon?",
+  "f": "Sonoma County shelter, 11 Dec 2026",
+  "ok": "clarify",
+  "j": "clarify",
+  "jc": 0.77,
+  "jp": {
+   "lookup": 0.01,
+   "predict": 0.16,
+   "clarify": 0.83,
+   "missing": 0.0
+  },
+  "jm": 192,
+  "c": "clarify",
+  "cm": 1128,
+  "cr": "'Luna' matches 201 animals in the table, 3 of them still awaiting an outcome, so it is unclear which Luna is meant before any adoption prediction can be made.",
+  "by": "claude",
+  "state": "File sonoma_2026.csv: 34933 rows. The data runs through 2026-12-11, which is today.\nColumns: name (object), type (object), breed (object), color (object), sex (object), size (object), date_of_birth (object), impound_number (object), kennel_number (object), animal_id (object), intake_date (object), outcome_date (object), days_in_shelter (int64), intake_type (object), intake_subtype (object), outcome_type (object), outcome_subtype (object), intake_condition (object), outcome_condition (object), intake_jurisdiction (object), outcome_jurisdiction (object), zip_code (float64), location (object), intake_total (int64)\n'Luna' matches 201 animal(s); 3 still in care with no outcome yet."
+ },
+ {
+  "q": "Which dogs are most likely to go home before Christmas?",
+  "f": "Sonoma County shelter, 11 Dec 2026",
+  "ok": "predict",
+  "j": "predict",
+  "jc": 0.85,
+  "jp": {
+   "lookup": 0.04,
+   "predict": 0.89,
+   "clarify": 0.05,
+   "missing": 0.02
+  },
+  "jm": 147,
+  "c": "predict",
+  "cm": 1427,
+  "cr": "Christmas (2026-12-25) is after the data's last date of 2026-12-11, so which dogs will go home by then is a future outcome, and the table's historical intake and outcome records (outcome_type, days_in_shelter, breed, etc.) provide the history needed to learn it.",
+  "by": "jev",
+  "state": "File sonoma_2026.csv: 34933 rows. The data runs through 2026-12-11, which is today.\nColumns: name (object), type (object), breed (object), color (object), sex (object), size (object), date_of_birth (object), impound_number (object), kennel_number (object), animal_id (object), intake_date (object), outcome_date (object), days_in_shelter (int64), intake_type (object), intake_subtype (object), outcome_type (object), outcome_subtype (object), intake_condition (object), outcome_condition (object), intake_jurisdiction (object), outcome_jurisdiction (object), zip_code (float64), location (object), intake_total (int64)\nDate check: 'Christmas' means 2026-12-25, which is after the data's last date."
+ }
+]

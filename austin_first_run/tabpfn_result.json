@@ -1,0 +1,160 @@
+{
+ "seconds": 22.514891147613525,
+ "n_train": 380090,
+ "n_test": 3651,
+ "n_feats": 13,
+ "tabpfn": {
+  "auc": 0.721486345612271,
+  "brier_skill": 0.08465403625560786
+ },
+ "lgbm": {
+  "auc": 0.733149377783001,
+  "brier_skill": 0.10356585923971517
+ },
+ "d18": {
+  "n": 907,
+  "adopted": 129,
+  "expected": 163.1455644042435
+ },
+ "A901594": [
+  {
+   "d": "2024-12-18 12:00:00",
+   "id": "A901594",
+   "atype": "Dog",
+   "breed": "Siberian Husky",
+   "age": "7 years",
+   "days_in_care": 107.95833333333333,
+   "y": 0,
+   "p_tabpfn": 0.25991639494895935,
+   "p_lgbm": 0.07215194039973263
+  }
+ ],
+ "A909180": [
+  {
+   "d": "2024-12-18 12:00:00",
+   "id": "A909180",
+   "atype": "Dog",
+   "breed": "Pit Bull Mix",
+   "age": "3 years",
+   "days_in_care": 160.08333333333334,
+   "y": 0,
+   "p_tabpfn": 0.04347921907901764,
+   "p_lgbm": 0.04350582161288688
+  }
+ ],
+ "top_dogs": [
+  {
+   "d": "2024-12-18 12:00:00",
+   "id": "A919836",
+   "atype": "Dog",
+   "breed": "Yorkshire Terrier/Cairn Terrier",
+   "age": "5 months",
+   "days_in_care": 1.9166666666666667,
+   "y": 1,
+   "p_tabpfn": 0.6785586476325989,
+   "p_lgbm": 0.6099686503685012
+  },
+  {
+   "d": "2024-12-18 12:00:00",
+   "id": "A918248",
+   "atype": "Dog",
+   "breed": "Italian Greyhound Mix",
+   "age": "3 months",
+   "days_in_care": 7.958333333333333,
+   "y": 0,
+   "p_tabpfn": 0.631312906742096,
+   "p_lgbm": 0.6083593512893004
+  },
+  {
+   "d": "2024-12-18 12:00:00",
+   "id": "A919796",
+   "atype": "Dog",
+   "breed": "Chihuahua Shorthair",
+   "age": "1 month",
+   "days_in_care": 2.0416666666666665,
+   "y": 1,
+   "p_tabpfn": 0.6083410382270813,
+   "p_lgbm": 0.4855948080488409
+  },
+  {
+   "d": "2024-12-18 12:00:00",
+   "id": "A919603",
+   "atype": "Dog",
+   "breed": "Labrador Retriever",
+   "age": "4 months",
+   "days_in_care": 6.083333333333333,
+   "y": 1,
+   "p_tabpfn": 0.5657788515090942,
+   "p_lgbm": 0.48290411109432285
+  },
+  {
+   "d": "2024-12-18 12:00:00",
+   "id": "A919671",
+   "atype": "Dog",
+   "breed": "Cane Corso",
+   "age": "4 months",
+   "days_in_care": 5.041666666666667,
+   "y": 1,
+   "p_tabpfn": 0.5614351630210876,
+   "p_lgbm": 0.5311716897154566
+  },
+  {
+   "d": "2024-12-18 12:00:00",
+   "id": "A919712",
+   "atype": "Dog",
+   "breed": "Australian Cattle Dog Mix",
+   "age": "1 month",
+   "days_in_care": 4.791666666666667,
+   "y": 0,
+   "p_tabpfn": 0.5005258917808533,
+   "p_lgbm": 0.37785429892341804
+  },
+  {
+   "d": "2024-12-18 12:00:00",
+   "id": "A919838",
+   "atype": "Dog",
+   "breed": "Labrador Retriever/German Shepherd",
+   "age": "1 month",
+   "days_in_care": 1.8333333333333333,
+   "y": 0,
+   "p_tabpfn": 0.4959786534309387,
+   "p_lgbm": 0.550232756276645
+  },
+  {
+   "d": "2024-12-18 12:00:00",
+   "id": "A919820",
+   "atype": "Dog",
+   "breed": "Labrador Retriever",
+   "age": "6 months",
+   "days_in_care": 2.0,
+   "y": 0,
+   "p_tabpfn": 0.49486616253852844,
+   "p_lgbm": 0.41625442065515916
+  },
+  {
+   "d": "2024-12-18 12:00:00",
+   "id": "A919842",
+   "atype": "Dog",
+   "breed": "Border Collie Mix",
+   "age": "9 months",
+   "days_in_care": 1.75,
+   "y": 0,
+   "p_tabpfn": 0.4921191334724426,
+   "p_lgbm": 0.4479634197494392
+  },
+  {
+   "d": "2024-12-18 12:00:00",
+   "id": "A918392",
+   "atype": "Dog",
+   "breed": "Norfolk Terrier",
+   "age": "1 year",
+   "days_in_care": 6.916666666666667,
+   "y": 0,
+   "p_tabpfn": 0.48402389883995056,
+   "p_lgbm": 0.5467558375967158
+  }
+ ],
+ "dogs_top10_hit": 4,
+ "dogs_n": 497,
+ "dogs_rate": 0.08450704225352113
+}

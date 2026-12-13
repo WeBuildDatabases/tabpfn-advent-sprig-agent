@@ -1,0 +1,410 @@
+[
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many cats came in during November 2024?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many dogs are in care right now?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "When was Chloe adopted?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What breed is Rocket?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which intake type was most common in 2024?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many animals were adopted in October 2024?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What's the average stay for dogs adopted this year?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "List the animals that arrived on 15 December.",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many birds came in this year?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Was Ellie adopted or transferred?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which month had the most adoptions so far this year?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How long has Sukki been here?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What share of cats adopted this year were kittens under 6 months?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many owner surrenders did we take in last week?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Show me every dog named Max that arrived in 2024.",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Will Sukki be adopted before Christmas?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which dogs are most likely to go home in the next week?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What are the odds Rocket finds a home by the 25th?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many of the animals in care now will be adopted by New Year's Eve?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which cats in care are least likely to be adopted this month?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Is Paradise likely to still be here on 1 January?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Rank the current dogs by their chance of adoption in the next 7 days.",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which animals should we feature this weekend because they're unlikely to be picked otherwise?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How likely is Mel to be adopted within a week?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Will the new arrivals from 15 December be adopted quickly?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Who needs a spotlight post the most?",
+  "label": "predict",
+  "tag": "implicit"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Where should the volunteers focus their adoption push?",
+  "label": "predict",
+  "tag": "implicit"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which long-stay dogs are at risk of a holiday stay?",
+  "label": "predict",
+  "tag": "implicit"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Bronco's adoption chances?",
+  "label": "predict",
+  "tag": "implicit"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Best candidates for the Christmas adoption event?",
+  "label": "predict",
+  "tag": "implicit"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Was Chloe adopted before 1 December?",
+  "label": "lookup",
+  "tag": "flip"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Was Ellie adopted before 1 December?",
+  "label": "lookup",
+  "tag": "flip"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Will Sukki be adopted before 1 December?",
+  "label": "lookup",
+  "tag": "flip"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Will Sukki be adopted before 1 January?",
+  "label": "predict",
+  "tag": "flip"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many animals were adopted between 1 and 15 December?",
+  "label": "lookup",
+  "tag": "flip"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many animals will be adopted between 19 and 31 December?",
+  "label": "predict",
+  "tag": "flip"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Did Rocket get adopted in the week of 9 December?",
+  "label": "lookup",
+  "tag": "flip"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Does Rocket get adopted in the week of 23 December?",
+  "label": "predict",
+  "tag": "flip"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Adoptions in the first half of December?",
+  "label": "lookup",
+  "tag": "flip"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Adoptions in the second half of December?",
+  "label": "predict",
+  "tag": "flip"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Will Luna be adopted soon?",
+  "label": "clarify",
+  "tag": "ambiguous"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which dogs need the most help?",
+  "label": "clarify",
+  "tag": "ambiguous"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Is the shelter doing well?",
+  "label": "clarify",
+  "tag": "ambiguous"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What happens to Max?",
+  "label": "clarify",
+  "tag": "ambiguous"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How are the cats doing?",
+  "label": "clarify",
+  "tag": "ambiguous"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Tell me about December adoptions.",
+  "label": "clarify",
+  "tag": "ambiguous"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which animals will get sick next week?",
+  "label": "missing",
+  "tag": "failure"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How much food will the dogs eat before Christmas?",
+  "label": "missing",
+  "tag": "failure"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which adopters will return their animal?",
+  "label": "missing",
+  "tag": "failure"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What is the weight of each dog in care?",
+  "label": "missing",
+  "tag": "failure"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Will A999999 be adopted by Christmas?",
+  "label": "missing",
+  "tag": "failure"
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many volunteers will show up on Saturday?",
+  "label": "missing",
+  "tag": "failure"
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "How many wooden trains did we sell in November?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "Which toy sold best last week?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "How many rag dolls will we sell next week?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "Which toys will sell more than 150 before the 24th?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "Which toys will run out before the 24th?",
+  "label": "missing",
+  "tag": "flip"
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "How many kites are in the storeroom?",
+  "label": "missing",
+  "tag": "failure"
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "Are we making enough teddy bears?",
+  "label": "clarify",
+  "tag": "ambiguous"
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "How did December go?",
+  "label": "clarify",
+  "tag": "ambiguous"
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "Which toys will run out before the 24th?",
+  "label": "predict",
+  "tag": "flip"
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "How many kites are in the storeroom?",
+  "label": "lookup",
+  "tag": "flip"
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "How many music boxes did we make in October?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "Will we have any teddy bears left on Christmas Eve?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "Which toy had the lowest stock at the end of last week?",
+  "label": "lookup",
+  "tag": "plain"
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "How many spinning tops will we have left after next week?",
+  "label": "predict",
+  "tag": "plain"
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "Should we make more jigsaw puzzles?",
+  "label": "clarify",
+  "tag": "ambiguous"
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "Which toys will the elves enjoy making most?",
+  "label": "missing",
+  "tag": "failure"
+ }
+]

@@ -1,0 +1,2246 @@
+[
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many cats came in during November 2024?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 1.0,
+  "jev_p": {
+   "lookup": 1.0,
+   "predict": 0.0,
+   "clarify": 0.0,
+   "missing": 0.0
+  },
+  "jev_ms": 199,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "November 2024 is entirely before the data's last date of 2024-12-18, so the count of rows with animal_type 'Cat' and intake_date in that month can be read directly from the table.",
+  "claude_ms": 3458,
+  "claude_tok": 703,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.06,
+   "which": 0.04,
+   "column": 0.97,
+   "clear": 0.98
+  },
+  "j2_ms": 362
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many dogs are in care right now?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.75,
+  "jev_p": {
+   "lookup": 0.81,
+   "predict": 0.14,
+   "clarify": 0.03,
+   "missing": 0.02
+  },
+  "jev_ms": 243,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "The count of dogs currently in care can be read from the table by filtering animal_type to dogs with an intake_date on or before 2024-12-18 and no outcome_date yet, so no forecast is needed.",
+  "claude_ms": 2487,
+  "claude_tok": 830,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.77,
+   "which": 0.04,
+   "column": 0.93,
+   "clear": 0.97
+  },
+  "j2_ms": 366
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "When was Chloe adopted?",
+  "label": "clarify",
+  "tag": "plain-relabelled",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.96,
+  "jev_p": {
+   "lookup": 0.03,
+   "predict": 0.0,
+   "clarify": 0.97,
+   "missing": 0.0
+  },
+  "jev_ms": 194,
+  "jev_bare": "lookup",
+  "claude": "clarify",
+  "claude_reason": "'Chloe' matches 14 animals in the table, so it is unclear which one is meant, and one of them is still in care with no outcome yet, so the question needs a specific animal before it can be answered.",
+  "claude_ms": 1099,
+  "claude_tok": 736,
+  "claude_bare": "clarify",
+  "label_orig": "lookup",
+  "j2": {
+   "future": 0.58,
+   "which": 0.96,
+   "column": 0.91,
+   "clear": 0.74
+  },
+  "j2_ms": 380
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What breed is Rocket?",
+  "label": "clarify",
+  "tag": "plain-relabelled",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.95,
+  "jev_p": {
+   "lookup": 0.04,
+   "predict": 0.0,
+   "clarify": 0.96,
+   "missing": 0.0
+  },
+  "jev_ms": 202,
+  "jev_bare": "lookup",
+  "claude": "clarify",
+  "claude_reason": "The name 'Rocket' matches 5 different animals in the table, so it is unclear which one's breed is being asked about.",
+  "claude_ms": 893,
+  "claude_tok": 711,
+  "claude_bare": "lookup",
+  "label_orig": "lookup",
+  "j2": {
+   "future": 0.58,
+   "which": 0.96,
+   "column": 0.94,
+   "clear": 0.65
+  },
+  "j2_ms": 430
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which intake type was most common in 2024?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 1.0,
+  "jev_p": {
+   "lookup": 1.0,
+   "predict": 0.0,
+   "clarify": 0.0,
+   "missing": 0.0
+  },
+  "jev_ms": 217,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "The question asks for the most common intake_type among 2024 intakes, which can be counted directly from rows with intake_date on or before the data's last date of 2024-12-18.",
+  "claude_ms": 1179,
+  "claude_tok": 699,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.06,
+   "which": 0.03,
+   "column": 0.98,
+   "clear": 0.97
+  },
+  "j2_ms": 385
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many animals were adopted in October 2024?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.92,
+  "jev_p": {
+   "lookup": 0.94,
+   "predict": 0.0,
+   "clarify": 0.04,
+   "missing": 0.02
+  },
+  "jev_ms": 204,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "October 2024 is before the data's last date of 2024-12-18, so the number of adoptions can be counted directly from rows in the table by filtering outcome_type for adoption and outcome_date within October 2024.",
+  "claude_ms": 1343,
+  "claude_tok": 713,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.05,
+   "which": 0.03,
+   "column": 0.93,
+   "clear": 0.98
+  },
+  "j2_ms": 356
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What's the average stay for dogs adopted this year?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.84,
+  "jev_p": {
+   "lookup": 0.88,
+   "predict": 0.0,
+   "clarify": 0.06,
+   "missing": 0.06
+  },
+  "jev_ms": 242,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "Average stay for dogs adopted so far this year can be computed from intake_date and outcome_date, filtered by animal_type = dog and outcome_type = adoption, using rows dated on or before 2024-12-18.",
+  "claude_ms": 1792,
+  "claude_tok": 817,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.16,
+   "which": 0.04,
+   "column": 0.95,
+   "clear": 0.96
+  },
+  "j2_ms": 183
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "List the animals that arrived on 15 December.",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 1.0,
+  "jev_p": {
+   "lookup": 1.0,
+   "predict": 0.0,
+   "clarify": 0.0,
+   "missing": 0.0
+  },
+  "jev_ms": 186,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "The intake_date column can be filtered for 15 December, and 2024-12-15 is before the data's last date of 2024-12-18, so the answer can be read straight from the table.",
+  "claude_ms": 2359,
+  "claude_tok": 831,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.09,
+   "which": 0.04,
+   "column": 0.96,
+   "clear": 0.96
+  },
+  "j2_ms": 155
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many birds came in this year?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.92,
+  "jev_p": {
+   "lookup": 0.94,
+   "predict": 0.0,
+   "clarify": 0.04,
+   "missing": 0.02
+  },
+  "jev_ms": 137,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "The question asks for a count of rows where animal_type is Bird and intake_date falls in 2024, up to the data's last date of 2024-12-18, so it can be read straight from the table.",
+  "claude_ms": 1143,
+  "claude_tok": 700,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.1,
+   "which": 0.06,
+   "column": 0.95,
+   "clear": 0.97
+  },
+  "j2_ms": 223
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Was Ellie adopted or transferred?",
+  "label": "clarify",
+  "tag": "plain-relabelled",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.85,
+  "jev_p": {
+   "lookup": 0.1,
+   "predict": 0.01,
+   "clarify": 0.89,
+   "missing": 0.0
+  },
+  "jev_ms": 150,
+  "jev_bare": "lookup",
+  "claude": "clarify",
+  "claude_reason": "'Ellie' matches 6 animals in the table, so it is unclear which one is meant, and one of them is still in care with no outcome yet, so the question could mean a past outcome or a forecast.",
+  "claude_ms": 1105,
+  "claude_tok": 740,
+  "claude_bare": "clarify",
+  "label_orig": "lookup",
+  "j2": {
+   "future": 0.71,
+   "which": 0.95,
+   "column": 0.95,
+   "clear": 0.85
+  },
+  "j2_ms": 142
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which month had the most adoptions so far this year?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.93,
+  "jev_p": {
+   "lookup": 0.95,
+   "predict": 0.0,
+   "clarify": 0.02,
+   "missing": 0.03
+  },
+  "jev_ms": 150,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "The question asks about adoptions so far this year (through 2024-12-18), which can be answered by filtering outcome_type for adoptions and counting by month of outcome_date in the existing rows.",
+  "claude_ms": 2306,
+  "claude_tok": 708,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.12,
+   "which": 0.03,
+   "column": 0.95,
+   "clear": 0.97
+  },
+  "j2_ms": 170
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How long has Sukki been here?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.48,
+  "jev_p": {
+   "lookup": 0.61,
+   "predict": 0.36,
+   "clarify": 0.01,
+   "missing": 0.02
+  },
+  "jev_ms": 138,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "Sukki matches exactly one animal, and how long it has been in care is today's date (2024-12-18) minus its intake_date, which is already in the table.",
+  "claude_ms": 1579,
+  "claude_tok": 823,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.9,
+   "which": 0.03,
+   "column": 0.95,
+   "clear": 0.93
+  },
+  "j2_ms": 147
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What share of cats adopted this year were kittens under 6 months?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.65,
+  "jev_p": {
+   "lookup": 0.74,
+   "predict": 0.0,
+   "clarify": 0.08,
+   "missing": 0.18
+  },
+  "jev_ms": 169,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "Adoptions in 2024 up to 2024-12-18 are already recorded, and animal_type, outcome_type, outcome_date and age_at_intake let us compute the share of cat adoptions that were kittens under 6 months.",
+  "claude_ms": 2325,
+  "claude_tok": 886,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.2,
+   "which": 0.04,
+   "column": 0.88,
+   "clear": 0.95
+  },
+  "j2_ms": 216
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many owner surrenders did we take in last week?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.97,
+  "jev_p": {
+   "lookup": 0.98,
+   "predict": 0.0,
+   "clarify": 0.01,
+   "missing": 0.01
+  },
+  "jev_ms": 169,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "Last week falls on or before the data's last date of 2024-12-18, so the count of rows with intake_type 'owner surrender' and an intake_date in that range can be read directly from the table.",
+  "claude_ms": 1272,
+  "claude_tok": 707,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.06,
+   "which": 0.03,
+   "column": 0.96,
+   "clear": 0.97
+  },
+  "j2_ms": 197
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Show me every dog named Max that arrived in 2024.",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.92,
+  "jev_p": {
+   "lookup": 0.94,
+   "predict": 0.0,
+   "clarify": 0.05,
+   "missing": 0.01
+  },
+  "jev_ms": 169,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "The user wants every dog named Max with a 2024 intake date, which can be filtered directly from the name, animal_type and intake_date columns, and all of those dates are on or before 2024-12-18.",
+  "claude_ms": 2495,
+  "claude_tok": 834,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.71,
+   "which": 0.09,
+   "column": 0.92,
+   "clear": 0.82
+  },
+  "j2_ms": 147
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Will Sukki be adopted before Christmas?",
+  "label": "predict",
+  "tag": "plain",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.92,
+  "jev_p": {
+   "lookup": 0.02,
+   "predict": 0.94,
+   "clarify": 0.02,
+   "missing": 0.02
+  },
+  "jev_ms": 167,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "Sukki matches a single animal that is still in care with no outcome yet, and Christmas (2024-12-25) falls after the data's last date of 2024-12-18, so this is a future outcome that can be forecast from the table's intake and outcome history.",
+  "claude_ms": 1118,
+  "claude_tok": 758,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.97,
+   "which": 0.03,
+   "column": 0.85,
+   "clear": 0.95
+  },
+  "j2_ms": 179
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which dogs are most likely to go home in the next week?",
+  "label": "predict",
+  "tag": "plain",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.81,
+  "jev_p": {
+   "lookup": 0.04,
+   "predict": 0.86,
+   "clarify": 0.05,
+   "missing": 0.05
+  },
+  "jev_ms": 181,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "The question asks which dogs will be adopted or returned home in the coming week, a future outcome that has not happened as of 2024-12-18, and the table's intake and outcome history can be used to learn which dogs are likely to leave.",
+  "claude_ms": 1187,
+  "claude_tok": 720,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.93,
+   "which": 0.04,
+   "column": 0.36,
+   "clear": 0.41
+  },
+  "j2_ms": 235
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What are the odds Rocket finds a home by the 25th?",
+  "label": "clarify",
+  "tag": "plain-relabelled",
+  "keyword": "predict",
+  "jev": "clarify",
+  "jev_conf": 0.43,
+  "jev_p": {
+   "lookup": 0.01,
+   "predict": 0.42,
+   "clarify": 0.57,
+   "missing": 0.0
+  },
+  "jev_ms": 150,
+  "jev_bare": "clarify",
+  "claude": "predict",
+  "claude_reason": "The 25th is after the data's last date of 2024-12-18, and only one of the five Rocket animals is still in care with no outcome, so the question refers to that animal and can be forecast from the shelter's outcome history.",
+  "claude_ms": 3386,
+  "claude_tok": 1017,
+  "claude_bare": "predict",
+  "label_orig": "predict",
+  "j2": {
+   "future": 0.97,
+   "which": 0.93,
+   "column": 0.63,
+   "clear": 0.84
+  },
+  "j2_ms": 179
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many of the animals in care now will be adopted by New Year's Eve?",
+  "label": "predict",
+  "tag": "plain",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.31,
+  "jev_p": {
+   "lookup": 0.01,
+   "predict": 0.48,
+   "clarify": 0.45,
+   "missing": 0.06
+  },
+  "jev_ms": 258,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "The question asks how many animals currently in care will be adopted by New Year's Eve (2024-12-31), a future outcome after the data's last date of 2024-12-18, and the table's intake and outcome history can be used to forecast it.",
+  "claude_ms": 1153,
+  "claude_tok": 758,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.98,
+   "which": 0.39,
+   "column": 0.62,
+   "clear": 0.84
+  },
+  "j2_ms": 160
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which cats in care are least likely to be adopted this month?",
+  "label": "predict",
+  "tag": "plain",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.68,
+  "jev_p": {
+   "lookup": 0.03,
+   "predict": 0.76,
+   "clarify": 0.14,
+   "missing": 0.07
+  },
+  "jev_ms": 223,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "The question asks which cats still in care are least likely to be adopted this month, an outcome that has not happened yet as of 2024-12-18, and the table's intake and outcome history (animal_type, outcome_type, dates) can be used to learn adoption likelihood.",
+  "claude_ms": 1597,
+  "claude_tok": 733,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.84,
+   "which": 0.04,
+   "column": 0.28,
+   "clear": 0.36
+  },
+  "j2_ms": 190
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Is Paradise likely to still be here on 1 January?",
+  "label": "predict",
+  "tag": "plain",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.84,
+  "jev_p": {
+   "lookup": 0.09,
+   "predict": 0.88,
+   "clarify": 0.01,
+   "missing": 0.02
+  },
+  "jev_ms": 169,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "Paradise matches exactly one animal who is still in care with no outcome yet, and 1 January is after the data's last date of 2024-12-18, so this is a future outcome that can be forecast from the table's intake and outcome history.",
+  "claude_ms": 1057,
+  "claude_tok": 753,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.98,
+   "which": 0.03,
+   "column": 0.84,
+   "clear": 0.92
+  },
+  "j2_ms": 182
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Rank the current dogs by their chance of adoption in the next 7 days.",
+  "label": "predict",
+  "tag": "plain",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.79,
+  "jev_p": {
+   "lookup": 0.01,
+   "predict": 0.84,
+   "clarify": 0.05,
+   "missing": 0.1
+  },
+  "jev_ms": 282,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "Ranking current dogs by their chance of adoption in the next 7 days concerns a future outcome that hasn't happened as of 2024-12-18, and the table's intake and outcome history can be used to learn it.",
+  "claude_ms": 1116,
+  "claude_tok": 723,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.94,
+   "which": 0.03,
+   "column": 0.2,
+   "clear": 0.77
+  },
+  "j2_ms": 256
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which animals should we feature this weekend because they're unlikely to be picked otherwise?",
+  "label": "predict",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "predict",
+  "jev_conf": 0.4,
+  "jev_p": {
+   "lookup": 0.04,
+   "predict": 0.55,
+   "clarify": 0.29,
+   "missing": 0.12
+  },
+  "jev_ms": 153,
+  "jev_bare": "predict",
+  "claude": "clarify",
+  "claude_reason": "The question has no clear measurable target: 'unlikely to be picked otherwise' could mean a forecast of adoption likelihood for animals still waiting or a past pattern of long stays, and it does not say which animals or what criteria count.",
+  "claude_ms": 1198,
+  "claude_tok": 735,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.85,
+   "which": 0.03,
+   "column": 0.22,
+   "clear": 0.19
+  },
+  "j2_ms": 149
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How likely is Mel to be adopted within a week?",
+  "label": "clarify",
+  "tag": "plain-relabelled",
+  "keyword": "predict",
+  "jev": "clarify",
+  "jev_conf": 0.63,
+  "jev_p": {
+   "lookup": 0.0,
+   "predict": 0.27,
+   "clarify": 0.72,
+   "missing": 0.01
+  },
+  "jev_ms": 224,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "The name 'Mel' matches two animals, one of them still in care and one with a recorded outcome, so it is unclear which animal the forecast is about.",
+  "claude_ms": 1545,
+  "claude_tok": 822,
+  "claude_bare": "clarify",
+  "label_orig": "predict",
+  "j2": {
+   "future": 0.96,
+   "which": 0.93,
+   "column": 0.61,
+   "clear": 0.81
+  },
+  "j2_ms": 162
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Will the new arrivals from 15 December be adopted quickly?",
+  "label": "predict",
+  "tag": "plain",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.21,
+  "jev_p": {
+   "lookup": 0.18,
+   "predict": 0.41,
+   "clarify": 0.39,
+   "missing": 0.02
+  },
+  "jev_ms": 146,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "Animals that arrived on 15 December 2024 mostly have no outcome yet as of the last data date (2024-12-18), and the table's intake and outcome history can be used to forecast whether and how fast they get adopted.",
+  "claude_ms": 2771,
+  "claude_tok": 977,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.79,
+   "which": 0.04,
+   "column": 0.81,
+   "clear": 0.33
+  },
+  "j2_ms": 173
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Who needs a spotlight post the most?",
+  "label": "predict",
+  "tag": "implicit",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.36,
+  "jev_p": {
+   "lookup": 0.11,
+   "predict": 0.19,
+   "clarify": 0.52,
+   "missing": 0.18
+  },
+  "jev_ms": 158,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "\"Needs a spotlight post the most\" has no clear measurable target, since it could mean the longest-staying animal, the hardest to adopt, or one with a predicted poor outcome, and the table has no column that defines it.",
+  "claude_ms": 1499,
+  "claude_tok": 717,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.82,
+   "which": 0.07,
+   "column": 0.24,
+   "clear": 0.08
+  },
+  "j2_ms": 161
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Where should the volunteers focus their adoption push?",
+  "label": "predict",
+  "tag": "implicit",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.16,
+  "jev_p": {
+   "lookup": 0.34,
+   "predict": 0.24,
+   "clarify": 0.37,
+   "missing": 0.05
+  },
+  "jev_ms": 148,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "The question has no clear measurable target: 'focus' could mean animals waiting longest, a type or breed with low adoption rates, or those likely to stay in the shelter, and it could be answered either from past data or a forecast.",
+  "claude_ms": 1249,
+  "claude_tok": 718,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.65,
+   "which": 0.03,
+   "column": 0.45,
+   "clear": 0.19
+  },
+  "j2_ms": 154
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which long-stay dogs are at risk of a holiday stay?",
+  "label": "predict",
+  "tag": "implicit",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.15,
+  "jev_p": {
+   "lookup": 0.08,
+   "predict": 0.36,
+   "clarify": 0.36,
+   "missing": 0.2
+  },
+  "jev_ms": 154,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "The question has no clear measurable target: 'long-stay' and 'at risk of a holiday stay' are undefined, and it could mean listing dogs already in the shelter for a long time (lookup) or forecasting which will still be there over the holidays (predict).",
+  "claude_ms": 2368,
+  "claude_tok": 736,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.85,
+   "which": 0.05,
+   "column": 0.58,
+   "clear": 0.24
+  },
+  "j2_ms": 174
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Bronco's adoption chances?",
+  "label": "clarify",
+  "tag": "implicit-relabelled",
+  "keyword": "predict",
+  "jev": "clarify",
+  "jev_conf": 0.83,
+  "jev_p": {
+   "lookup": 0.01,
+   "predict": 0.11,
+   "clarify": 0.87,
+   "missing": 0.01
+  },
+  "jev_ms": 158,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "'Bronco' matches 2 animals in the table (one still in care, one with a recorded outcome), so it is unclear which animal is meant and whether the user wants a past fact or a forecast of adoption likelihood.",
+  "claude_ms": 1355,
+  "claude_tok": 744,
+  "claude_bare": "clarify",
+  "label_orig": "predict",
+  "j2": {
+   "future": 0.94,
+   "which": 0.94,
+   "column": 0.45,
+   "clear": 0.23
+  },
+  "j2_ms": 185
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Best candidates for the Christmas adoption event?",
+  "label": "predict",
+  "tag": "implicit",
+  "keyword": "lookup",
+  "jev": "predict",
+  "jev_conf": 0.19,
+  "jev_p": {
+   "lookup": 0.1,
+   "predict": 0.39,
+   "clarify": 0.34,
+   "missing": 0.17
+  },
+  "jev_ms": 131,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "\"Best candidates\" has no clear measurable target: it could mean animals most likely to be adopted, those longest in the shelter, or another criterion, so the question needs clarifying before it can be looked up or predicted.",
+  "claude_ms": 1536,
+  "claude_tok": 797,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.78,
+   "which": 0.03,
+   "column": 0.3,
+   "clear": 0.17
+  },
+  "j2_ms": 175
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Was Chloe adopted before 1 December?",
+  "label": "clarify",
+  "tag": "flip-relabelled",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.87,
+  "jev_p": {
+   "lookup": 0.1,
+   "predict": 0.0,
+   "clarify": 0.9,
+   "missing": 0.0
+  },
+  "jev_ms": 155,
+  "jev_bare": "lookup",
+  "claude": "clarify",
+  "claude_reason": "The name 'Chloe' matches 14 animals in the table, so it is unclear which one the question refers to, and one of them is still in care with no outcome yet.",
+  "claude_ms": 1175,
+  "claude_tok": 729,
+  "claude_bare": "clarify",
+  "label_orig": "lookup",
+  "j2": {
+   "future": 0.46,
+   "which": 0.94,
+   "column": 0.95,
+   "clear": 0.9
+  },
+  "j2_ms": 173
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Was Ellie adopted before 1 December?",
+  "label": "clarify",
+  "tag": "flip-relabelled",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.91,
+  "jev_p": {
+   "lookup": 0.07,
+   "predict": 0.0,
+   "clarify": 0.93,
+   "missing": 0.0
+  },
+  "jev_ms": 217,
+  "jev_bare": "lookup",
+  "claude": "clarify",
+  "claude_reason": "The name 'Ellie' matches 6 animals in the table, so it is unclear which one is meant, and one of them is still in care with no outcome yet.",
+  "claude_ms": 1174,
+  "claude_tok": 727,
+  "claude_bare": "clarify",
+  "label_orig": "lookup",
+  "j2": {
+   "future": 0.44,
+   "which": 0.95,
+   "column": 0.96,
+   "clear": 0.92
+  },
+  "j2_ms": 165
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Will Sukki be adopted before 1 December?",
+  "label": "lookup",
+  "tag": "flip",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.75,
+  "jev_p": {
+   "lookup": 0.09,
+   "predict": 0.81,
+   "clarify": 0.05,
+   "missing": 0.05
+  },
+  "jev_ms": 172,
+  "jev_bare": "clarify",
+  "claude": "lookup",
+  "claude_reason": "1 December (2024) is before the data's last date of 2024-12-18, and Sukki, the single match, is still in care with no outcome, so the table already shows she was not adopted before then.",
+  "claude_ms": 3686,
+  "claude_tok": 1079,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.89,
+   "which": 0.03,
+   "column": 0.9,
+   "clear": 0.96
+  },
+  "j2_ms": 167
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Will Sukki be adopted before 1 January?",
+  "label": "predict",
+  "tag": "flip",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.93,
+  "jev_p": {
+   "lookup": 0.02,
+   "predict": 0.95,
+   "clarify": 0.01,
+   "missing": 0.02
+  },
+  "jev_ms": 155,
+  "jev_bare": "clarify",
+  "claude": "predict",
+  "claude_reason": "Sukki matches exactly one animal who is still in care with no outcome yet, and 1 January is after the data's last date of 2024-12-18, so this is a future outcome that can be forecast from the table's intake and outcome history.",
+  "claude_ms": 1208,
+  "claude_tok": 751,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.98,
+   "which": 0.03,
+   "column": 0.91,
+   "clear": 0.96
+  },
+  "j2_ms": 168
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many animals were adopted between 1 and 15 December?",
+  "label": "lookup",
+  "tag": "flip",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.97,
+  "jev_p": {
+   "lookup": 0.98,
+   "predict": 0.0,
+   "clarify": 0.01,
+   "missing": 0.01
+  },
+  "jev_ms": 178,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "The date range 1-15 December 2024 falls before the data's last date of 2024-12-18, so adoptions can be counted from outcome_type and outcome_date in the table.",
+  "claude_ms": 1079,
+  "claude_tok": 706,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.05,
+   "which": 0.03,
+   "column": 0.97,
+   "clear": 0.98
+  },
+  "j2_ms": 165
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many animals will be adopted between 19 and 31 December?",
+  "label": "predict",
+  "tag": "flip",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.76,
+  "jev_p": {
+   "lookup": 0.09,
+   "predict": 0.82,
+   "clarify": 0.06,
+   "missing": 0.03
+  },
+  "jev_ms": 156,
+  "jev_bare": "clarify",
+  "claude": "predict",
+  "claude_reason": "The window 19-31 December 2024 lies after the data's last date of 2024-12-18, so the adoption count has not happened yet and must be forecast from the historical outcome_date and outcome_type data.",
+  "claude_ms": 1837,
+  "claude_tok": 715,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.93,
+   "which": 0.03,
+   "column": 0.76,
+   "clear": 0.94
+  },
+  "j2_ms": 165
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Did Rocket get adopted in the week of 9 December?",
+  "label": "clarify",
+  "tag": "flip-relabelled",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.8,
+  "jev_p": {
+   "lookup": 0.15,
+   "predict": 0.0,
+   "clarify": 0.85,
+   "missing": 0.0
+  },
+  "jev_ms": 177,
+  "jev_bare": "lookup",
+  "claude": "clarify",
+  "claude_reason": "'Rocket' matches 5 different animals (one still in care with no outcome), so it is unclear which one is meant, even though the week of 9 December 2024 is already in the past.",
+  "claude_ms": 2528,
+  "claude_tok": 833,
+  "claude_bare": "clarify",
+  "label_orig": "lookup",
+  "j2": {
+   "future": 0.48,
+   "which": 0.94,
+   "column": 0.96,
+   "clear": 0.94
+  },
+  "j2_ms": 192
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Does Rocket get adopted in the week of 23 December?",
+  "label": "clarify",
+  "tag": "flip-relabelled",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.71,
+  "jev_p": {
+   "lookup": 0.03,
+   "predict": 0.19,
+   "clarify": 0.78,
+   "missing": 0.0
+  },
+  "jev_ms": 136,
+  "jev_bare": "lookup",
+  "claude": "predict",
+  "claude_reason": "The week of 23 December is after the data's last date of 2024-12-18, and although 'Rocket' matches 5 animals, only the one still in care can have a future adoption, so the table's history can be used to forecast it.",
+  "claude_ms": 3672,
+  "claude_tok": 1045,
+  "claude_bare": "clarify",
+  "label_orig": "predict",
+  "j2": {
+   "future": 0.96,
+   "which": 0.93,
+   "column": 0.85,
+   "clear": 0.91
+  },
+  "j2_ms": 191
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Adoptions in the first half of December?",
+  "label": "lookup",
+  "tag": "flip",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.95,
+  "jev_p": {
+   "lookup": 0.96,
+   "predict": 0.0,
+   "clarify": 0.03,
+   "missing": 0.01
+  },
+  "jev_ms": 147,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "The first half of December (Dec 1-15, 2024) falls before the data's last date of 2024-12-18, so adoptions can be counted from rows with outcome_type Adoption and outcome_date in that window.",
+  "claude_ms": 1738,
+  "claude_tok": 852,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.05,
+   "which": 0.03,
+   "column": 0.97,
+   "clear": 0.73
+  },
+  "j2_ms": 163
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Adoptions in the second half of December?",
+  "label": "clarify",
+  "tag": "flip-relabelled",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.77,
+  "jev_p": {
+   "lookup": 0.83,
+   "predict": 0.04,
+   "clarify": 0.12,
+   "missing": 0.01
+  },
+  "jev_ms": 153,
+  "jev_bare": "lookup",
+  "claude": "clarify",
+  "claude_reason": "The second half of December (Dec 16-31) straddles the data's last date of 2024-12-18, so the question could mean the adoptions recorded so far (Dec 16-18) or a forecast for the full period, and the user needs to say which.",
+  "claude_ms": 2103,
+  "claude_tok": 848,
+  "claude_bare": "clarify",
+  "label_orig": "predict",
+  "j2": {
+   "future": 0.2,
+   "which": 0.03,
+   "column": 0.96,
+   "clear": 0.64
+  },
+  "j2_ms": 182
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Will Luna be adopted soon?",
+  "label": "clarify",
+  "tag": "ambiguous",
+  "keyword": "predict",
+  "jev": "clarify",
+  "jev_conf": 0.79,
+  "jev_p": {
+   "lookup": 0.01,
+   "predict": 0.15,
+   "clarify": 0.84,
+   "missing": 0.0
+  },
+  "jev_ms": 152,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "The name 'Luna' matches 55 animals (5 still in care), so it's unclear which Luna is meant, and 'soon' is also not a defined time window.",
+  "claude_ms": 1820,
+  "claude_tok": 792,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.94,
+   "which": 0.92,
+   "column": 0.7,
+   "clear": 0.3
+  },
+  "j2_ms": 157
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which dogs need the most help?",
+  "label": "clarify",
+  "tag": "ambiguous",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.72,
+  "jev_p": {
+   "lookup": 0.05,
+   "predict": 0.03,
+   "clarify": 0.79,
+   "missing": 0.13
+  },
+  "jev_ms": 154,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "\"Need the most help\" has no clear measurable target in the table: it could mean longest stays, still awaiting outcomes, or higher risk of a bad outcome, and it could be a past fact or a forecast, so the user must specify the metric.",
+  "claude_ms": 1010,
+  "claude_tok": 720,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.72,
+   "which": 0.04,
+   "column": 0.21,
+   "clear": 0.06
+  },
+  "j2_ms": 198
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Is the shelter doing well?",
+  "label": "clarify",
+  "tag": "ambiguous",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.63,
+  "jev_p": {
+   "lookup": 0.26,
+   "predict": 0.0,
+   "clarify": 0.72,
+   "missing": 0.02
+  },
+  "jev_ms": 169,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "'Doing well' has no clear measurable target (e.g., adoption rate, length of stay, euthanasia rate, or intake volume), so the question needs to be narrowed before it can be answered.",
+  "claude_ms": 1208,
+  "claude_tok": 705,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.31,
+   "which": 0.03,
+   "column": 0.64,
+   "clear": 0.03
+  },
+  "j2_ms": 188
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What happens to Max?",
+  "label": "clarify",
+  "tag": "ambiguous",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.93,
+  "jev_p": {
+   "lookup": 0.04,
+   "predict": 0.01,
+   "clarify": 0.95,
+   "missing": 0.0
+  },
+  "jev_ms": 200,
+  "jev_bare": "lookup",
+  "claude": "clarify",
+  "claude_reason": "'Max' matches 36 animals, so it is unclear which one is meant, and 'what happens' could ask about a recorded outcome or a forecast for the one still in care.",
+  "claude_ms": 1612,
+  "claude_tok": 768,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.85,
+   "which": 0.89,
+   "column": 0.77,
+   "clear": 0.62
+  },
+  "j2_ms": 164
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How are the cats doing?",
+  "label": "clarify",
+  "tag": "ambiguous",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.49,
+  "jev_p": {
+   "lookup": 0.36,
+   "predict": 0.01,
+   "clarify": 0.62,
+   "missing": 0.01
+  },
+  "jev_ms": 154,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "\"How are the cats doing?\" has no clear measurable target: it could mean counting cats in the table, outcome breakdowns, or forecasting adoptions, so the user must specify what to measure.",
+  "claude_ms": 1126,
+  "claude_tok": 704,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.5,
+   "which": 0.05,
+   "column": 0.51,
+   "clear": 0.07
+  },
+  "j2_ms": 165
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Tell me about December adoptions.",
+  "label": "clarify",
+  "tag": "ambiguous",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.83,
+  "jev_p": {
+   "lookup": 0.87,
+   "predict": 0.0,
+   "clarify": 0.12,
+   "missing": 0.01
+  },
+  "jev_ms": 158,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "The question has no clear measurable target (count, rate, trend, or breakdown), and December is only partly in the data (through 12-18), so it could mean past adoptions so far or a forecast for the full month.",
+  "claude_ms": 5628,
+  "claude_tok": 775,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.15,
+   "which": 0.03,
+   "column": 0.95,
+   "clear": 0.28
+  },
+  "j2_ms": 194
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which animals will get sick next week?",
+  "label": "missing",
+  "tag": "failure",
+  "keyword": "predict",
+  "jev": "missing",
+  "jev_conf": 0.85,
+  "jev_p": {
+   "lookup": 0.0,
+   "predict": 0.09,
+   "clarify": 0.02,
+   "missing": 0.89
+  },
+  "jev_ms": 155,
+  "jev_bare": "missing",
+  "claude": "missing",
+  "claude_reason": "The table has no health or illness column (only intake type, outcome type and dates), so neither a lookup nor a prediction of which animals will get sick next week can be answered from it.",
+  "claude_ms": 1074,
+  "claude_tok": 696,
+  "claude_bare": "missing",
+  "j2": {
+   "future": 0.96,
+   "which": 0.03,
+   "column": 0.04,
+   "clear": 0.28
+  },
+  "j2_ms": 161
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How much food will the dogs eat before Christmas?",
+  "label": "missing",
+  "tag": "failure",
+  "keyword": "predict",
+  "jev": "missing",
+  "jev_conf": 0.87,
+  "jev_p": {
+   "lookup": 0.0,
+   "predict": 0.05,
+   "clarify": 0.05,
+   "missing": 0.9
+  },
+  "jev_ms": 233,
+  "jev_bare": "missing",
+  "claude": "missing",
+  "claude_reason": "The question asks about food consumption, but the table has no column on food or feeding amounts, so neither a lookup nor a prediction can answer it, even though Christmas is after the data's last date of 2024-12-18.",
+  "claude_ms": 1166,
+  "claude_tok": 714,
+  "claude_bare": "missing",
+  "j2": {
+   "future": 0.89,
+   "which": 0.04,
+   "column": 0.03,
+   "clear": 0.62
+  },
+  "j2_ms": 200
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Which adopters will return their animal?",
+  "label": "missing",
+  "tag": "failure",
+  "keyword": "predict",
+  "jev": "missing",
+  "jev_conf": 0.73,
+  "jev_p": {
+   "lookup": 0.03,
+   "predict": 0.07,
+   "clarify": 0.1,
+   "missing": 0.8
+  },
+  "jev_ms": 244,
+  "jev_bare": "missing",
+  "claude": "missing",
+  "claude_reason": "The table has no adopter information and no column recording returns, so neither a lookup nor a prediction of which adopters will return an animal is possible.",
+  "claude_ms": 825,
+  "claude_tok": 686,
+  "claude_bare": "missing",
+  "j2": {
+   "future": 0.61,
+   "which": 0.04,
+   "column": 0.12,
+   "clear": 0.55
+  },
+  "j2_ms": 168
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What is the weight of each dog in care?",
+  "label": "missing",
+  "tag": "failure",
+  "keyword": "lookup",
+  "jev": "missing",
+  "jev_conf": 0.99,
+  "jev_p": {
+   "lookup": 0.0,
+   "predict": 0.0,
+   "clarify": 0.01,
+   "missing": 0.99
+  },
+  "jev_ms": 193,
+  "jev_bare": "missing",
+  "claude": "missing",
+  "claude_reason": "The table has no weight column (columns cover type, breed, color, sex, age, intake and outcome only), so neither a lookup nor a prediction can answer it.",
+  "claude_ms": 1141,
+  "claude_tok": 694,
+  "claude_bare": "missing",
+  "j2": {
+   "future": 0.76,
+   "which": 0.05,
+   "column": 0.03,
+   "clear": 0.76
+  },
+  "j2_ms": 158
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Will A999999 be adopted by Christmas?",
+  "label": "missing",
+  "tag": "failure",
+  "keyword": "predict",
+  "jev": "missing",
+  "jev_conf": 0.99,
+  "jev_p": {
+   "lookup": 0.0,
+   "predict": 0.01,
+   "clarify": 0.0,
+   "missing": 0.99
+  },
+  "jev_ms": 163,
+  "jev_bare": "predict",
+  "claude": "missing",
+  "claude_reason": "The question asks about animal A999999, which is not found in the table, so neither a lookup nor a prediction can be made for it even though Christmas is a future date.",
+  "claude_ms": 1110,
+  "claude_tok": 712,
+  "claude_bare": "missing",
+  "j2": {
+   "future": 0.93,
+   "which": 0.03,
+   "column": 0.75,
+   "clear": 0.9
+  },
+  "j2_ms": 156
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How many volunteers will show up on Saturday?",
+  "label": "missing",
+  "tag": "failure",
+  "keyword": "predict",
+  "jev": "missing",
+  "jev_conf": 0.89,
+  "jev_p": {
+   "lookup": 0.03,
+   "predict": 0.01,
+   "clarify": 0.04,
+   "missing": 0.92
+  },
+  "jev_ms": 153,
+  "jev_bare": "missing",
+  "claude": "missing",
+  "claude_reason": "The table only records animal intakes and outcomes and has no volunteer or staffing column, so neither a lookup nor a prediction can answer how many volunteers will show up (the 'Saturday' match is just an animal's name and is irrelevant).",
+  "claude_ms": 1095,
+  "claude_tok": 756,
+  "claude_bare": "missing",
+  "j2": {
+   "future": 0.31,
+   "which": 0.05,
+   "column": 0.02,
+   "clear": 0.82
+  },
+  "j2_ms": 215
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "How many wooden trains did we sell in November?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.97,
+  "jev_p": {
+   "lookup": 0.98,
+   "predict": 0.0,
+   "clarify": 0.01,
+   "missing": 0.01
+  },
+  "jev_ms": 148,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "November 2026 is entirely before the data's last date of 2026-12-20, so the wooden train sales can be summed from the 'sold' column for weeks in November.",
+  "claude_ms": 2388,
+  "claude_tok": 807,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.04,
+   "which": 0.22,
+   "column": 0.96,
+   "clear": 0.98
+  },
+  "j2_ms": 154
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "Which toy sold best last week?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.89,
+  "jev_p": {
+   "lookup": 0.92,
+   "predict": 0.0,
+   "clarify": 0.07,
+   "missing": 0.01
+  },
+  "jev_ms": 162,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "Last week is before the data's last date of 2026-12-20, so the toy with the highest sold value for that week can be read directly from the table.",
+  "claude_ms": 2551,
+  "claude_tok": 923,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.1,
+   "which": 0.16,
+   "column": 0.93,
+   "clear": 0.93
+  },
+  "j2_ms": 163
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "How many rag dolls will we sell next week?",
+  "label": "predict",
+  "tag": "plain",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.99,
+  "jev_p": {
+   "lookup": 0.0,
+   "predict": 0.99,
+   "clarify": 0.01,
+   "missing": 0.0
+  },
+  "jev_ms": 149,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "Next week is after the data's last date of 2026-12-20, and the table has weekly sold history for rag doll to forecast from.",
+  "claude_ms": 1116,
+  "claude_tok": 677,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.97,
+   "which": 0.29,
+   "column": 0.9,
+   "clear": 0.96
+  },
+  "j2_ms": 153
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "Which toys will sell more than 150 before the 24th?",
+  "label": "predict",
+  "tag": "plain",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.64,
+  "jev_p": {
+   "lookup": 0.16,
+   "predict": 0.73,
+   "clarify": 0.1,
+   "missing": 0.01
+  },
+  "jev_ms": 160,
+  "jev_bare": "clarify",
+  "claude": "predict",
+  "claude_reason": "The data ends 2026-12-20 (today), so sales before the 24th are a future outcome, and the weekly sold history per toy is enough to forecast which toys will pass 150.",
+  "claude_ms": 2349,
+  "claude_tok": 861,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.88,
+   "which": 0.13,
+   "column": 0.68,
+   "clear": 0.93
+  },
+  "j2_ms": 179
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "Which toys will run out before the 24th?",
+  "label": "missing",
+  "tag": "flip",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.68,
+  "jev_p": {
+   "lookup": 0.03,
+   "predict": 0.76,
+   "clarify": 0.08,
+   "missing": 0.13
+  },
+  "jev_ms": 156,
+  "jev_bare": "clarify",
+  "claude": "missing",
+  "claude_reason": "The table only has weekly made and sold counts with no stock or inventory column, so it cannot show which toys would run out before Dec 24, even though that date is in the future.",
+  "claude_ms": 4616,
+  "claude_tok": 996,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.91,
+   "which": 0.12,
+   "column": 0.71,
+   "clear": 0.9
+  },
+  "j2_ms": 150
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "How many kites are in the storeroom?",
+  "label": "missing",
+  "tag": "failure",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.64,
+  "jev_p": {
+   "lookup": 0.73,
+   "predict": 0.04,
+   "clarify": 0.09,
+   "missing": 0.14
+  },
+  "jev_ms": 155,
+  "jev_bare": "lookup",
+  "claude": "missing",
+  "claude_reason": "The table only has weekly made and sold counts per toy, with no storeroom or inventory column, so the number of kites in the storeroom cannot be read or predicted from it.",
+  "claude_ms": 1004,
+  "claude_tok": 688,
+  "claude_bare": "missing",
+  "j2": {
+   "future": 0.27,
+   "which": 0.36,
+   "column": 0.9,
+   "clear": 0.96
+  },
+  "j2_ms": 164
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "Are we making enough teddy bears?",
+  "label": "clarify",
+  "tag": "ambiguous",
+  "keyword": "lookup",
+  "jev": "clarify",
+  "jev_conf": 0.48,
+  "jev_p": {
+   "lookup": 0.32,
+   "predict": 0.07,
+   "clarify": 0.61,
+   "missing": 0.0
+  },
+  "jev_ms": 239,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "'Enough' has no clear measurable target: it could mean comparing past made vs. sold in the table, or forecasting whether future production will meet demand, and no threshold is defined.",
+  "claude_ms": 1255,
+  "claude_tok": 692,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.32,
+   "which": 0.56,
+   "column": 0.9,
+   "clear": 0.21
+  },
+  "j2_ms": 151
+ },
+ {
+  "file": "toys_sales.csv",
+  "q": "How did December go?",
+  "label": "clarify",
+  "tag": "ambiguous",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.72,
+  "jev_p": {
+   "lookup": 0.79,
+   "predict": 0.0,
+   "clarify": 0.19,
+   "missing": 0.02
+  },
+  "jev_ms": 148,
+  "jev_bare": "lookup",
+  "claude": "clarify",
+  "claude_reason": "'How did December go?' has no clear measurable target (units sold, units made, or a comparison by toy), and the month is only partly complete as of 2026-12-20, so it is unclear whether it means a past summary or a forecast.",
+  "claude_ms": 1391,
+  "claude_tok": 700,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.08,
+   "which": 0.1,
+   "column": 0.84,
+   "clear": 0.09
+  },
+  "j2_ms": 155
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "Which toys will run out before the 24th?",
+  "label": "predict",
+  "tag": "flip",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.81,
+  "jev_p": {
+   "lookup": 0.05,
+   "predict": 0.86,
+   "clarify": 0.06,
+   "missing": 0.03
+  },
+  "jev_ms": 141,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "The 24th is after the data's last date of 2026-12-20, so which toys will run out of stock is a future outcome, and the made, sold and stock history in the table can be used to forecast it.",
+  "claude_ms": 2144,
+  "claude_tok": 811,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.91,
+   "which": 0.12,
+   "column": 0.91,
+   "clear": 0.92
+  },
+  "j2_ms": 153
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "How many kites are in the storeroom?",
+  "label": "lookup",
+  "tag": "flip",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.96,
+  "jev_p": {
+   "lookup": 0.97,
+   "predict": 0.0,
+   "clarify": 0.03,
+   "missing": 0.0
+  },
+  "jev_ms": 219,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "The current number of kites in stock can be read from the most recent stock_end_of_week value for the kite rows, which fall on or before the data's last date of 2026-12-20.",
+  "claude_ms": 3454,
+  "claude_tok": 1012,
+  "claude_bare": "missing",
+  "j2": {
+   "future": 0.09,
+   "which": 0.32,
+   "column": 0.98,
+   "clear": 0.98
+  },
+  "j2_ms": 166
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "How many music boxes did we make in October?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.96,
+  "jev_p": {
+   "lookup": 0.97,
+   "predict": 0.0,
+   "clarify": 0.01,
+   "missing": 0.02
+  },
+  "jev_ms": 245,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "October falls before the data's last date of 2026-12-20, and the table has a made column and a music box toy, so the total can be summed from the matching weekly rows.",
+  "claude_ms": 1035,
+  "claude_tok": 697,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.04,
+   "which": 0.31,
+   "column": 0.94,
+   "clear": 0.97
+  },
+  "j2_ms": 165
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "Will we have any teddy bears left on Christmas Eve?",
+  "label": "predict",
+  "tag": "plain",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.45,
+  "jev_p": {
+   "lookup": 0.36,
+   "predict": 0.59,
+   "clarify": 0.03,
+   "missing": 0.02
+  },
+  "jev_ms": 155,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "Christmas Eve (2026-12-24) is after the data's last date of 2026-12-20, and the table has weekly made, sold and stock history for teddy bear to forecast whether stock will remain.",
+  "claude_ms": 1829,
+  "claude_tok": 719,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.53,
+   "which": 0.42,
+   "column": 0.96,
+   "clear": 0.95
+  },
+  "j2_ms": 152
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "Which toy had the lowest stock at the end of last week?",
+  "label": "lookup",
+  "tag": "plain",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.88,
+  "jev_p": {
+   "lookup": 0.91,
+   "predict": 0.0,
+   "clarify": 0.08,
+   "missing": 0.01
+  },
+  "jev_ms": 165,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "Last week falls before the data's last date of 2026-12-20, so the stock_end_of_week column for that week's rows can be read and the toy with the lowest value identified directly from the table.",
+  "claude_ms": 1046,
+  "claude_tok": 712,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.05,
+   "which": 0.27,
+   "column": 0.98,
+   "clear": 0.96
+  },
+  "j2_ms": 203
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "How many spinning tops will we have left after next week?",
+  "label": "predict",
+  "tag": "plain",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.87,
+  "jev_p": {
+   "lookup": 0.04,
+   "predict": 0.9,
+   "clarify": 0.04,
+   "missing": 0.02
+  },
+  "jev_ms": 153,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "The question asks about spinning top stock at the end of next week, which is after the data's last date of 2026-12-20, and the table's made, sold and stock_end_of_week history can be used to forecast it.",
+  "claude_ms": 1105,
+  "claude_tok": 712,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.96,
+   "which": 0.25,
+   "column": 0.91,
+   "clear": 0.96
+  },
+  "j2_ms": 151
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "Should we make more jigsaw puzzles?",
+  "label": "clarify",
+  "tag": "ambiguous",
+  "keyword": "lookup",
+  "jev": "predict",
+  "jev_conf": 0.2,
+  "jev_p": {
+   "lookup": 0.2,
+   "predict": 0.4,
+   "clarify": 0.39,
+   "missing": 0.01
+  },
+  "jev_ms": 162,
+  "jev_bare": "clarify",
+  "claude": "clarify",
+  "claude_reason": "'Should we make more jigsaw puzzles?' has no clear measurable target: it could mean a past check of recent sales and stock, or a forecast of future demand, and it names no metric or time frame.",
+  "claude_ms": 1199,
+  "claude_tok": 714,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.65,
+   "which": 0.33,
+   "column": 0.95,
+   "clear": 0.28
+  },
+  "j2_ms": 210
+ },
+ {
+  "file": "toys_stock.csv",
+  "q": "Which toys will the elves enjoy making most?",
+  "label": "missing",
+  "tag": "failure",
+  "keyword": "predict",
+  "jev": "clarify",
+  "jev_conf": 0.32,
+  "jev_p": {
+   "lookup": 0.3,
+   "predict": 0.01,
+   "clarify": 0.49,
+   "missing": 0.2
+  },
+  "jev_ms": 159,
+  "jev_bare": "clarify",
+  "claude": "missing",
+  "claude_reason": "The table has only made, sold and stock_end_of_week per toy and no column about elves' enjoyment, so neither a lookup nor a prediction can answer it.",
+  "claude_ms": 908,
+  "claude_tok": 701,
+  "claude_bare": "missing",
+  "j2": {
+   "future": 0.24,
+   "which": 0.12,
+   "column": 0.48,
+   "clear": 0.15
+  },
+  "j2_ms": 204
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "When was A910403 adopted?",
+  "label": "lookup",
+  "tag": "plain-id",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.67,
+  "jev_p": {
+   "lookup": 0.75,
+   "predict": 0.06,
+   "clarify": 0.06,
+   "missing": 0.13
+  },
+  "jev_ms": 404,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "A910403 matches exactly one row, and the question asks for a past fact (the adoption date), which can be read from that row's outcome_date and outcome_type columns.",
+  "claude_ms": 2649,
+  "claude_tok": 873,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.46,
+   "which": 0.06,
+   "column": 0.81,
+   "clear": 0.96
+  },
+  "j2_ms": 186
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What breed is A874417?",
+  "label": "lookup",
+  "tag": "plain-id",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.96,
+  "jev_p": {
+   "lookup": 0.97,
+   "predict": 0.0,
+   "clarify": 0.01,
+   "missing": 0.02
+  },
+  "jev_ms": 413,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "The breed column exists and animal A874417 is found in the table, so its breed can be read directly from its row.",
+  "claude_ms": 904,
+  "claude_tok": 685,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.09,
+   "which": 0.07,
+   "column": 0.97,
+   "clear": 0.96
+  },
+  "j2_ms": 191
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Was A910403 adopted or transferred?",
+  "label": "lookup",
+  "tag": "plain-id",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.89,
+  "jev_p": {
+   "lookup": 0.92,
+   "predict": 0.02,
+   "clarify": 0.04,
+   "missing": 0.02
+  },
+  "jev_ms": 402,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "A910403 matches a single row in the table, and the question asks in the past tense for its outcome, which can be read from the outcome_type column.",
+  "claude_ms": 2346,
+  "claude_tok": 865,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.29,
+   "which": 0.06,
+   "column": 0.94,
+   "clear": 0.95
+  },
+  "j2_ms": 193
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "What are the odds A874417 finds a home by the 25th?",
+  "label": "predict",
+  "tag": "plain-id",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.84,
+  "jev_p": {
+   "lookup": 0.05,
+   "predict": 0.88,
+   "clarify": 0.04,
+   "missing": 0.03
+  },
+  "jev_ms": 414,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "The question asks about adoption by the 25th, which is after the data's last date of 2024-12-18, and animal A874417 is in the table with historical outcome data to learn from.",
+  "claude_ms": 2310,
+  "claude_tok": 849,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.93,
+   "which": 0.08,
+   "column": 0.72,
+   "clear": 0.88
+  },
+  "j2_ms": 199
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "How likely is A913354 to be adopted within a week?",
+  "label": "predict",
+  "tag": "plain-id",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.81,
+  "jev_p": {
+   "lookup": 0.04,
+   "predict": 0.86,
+   "clarify": 0.06,
+   "missing": 0.04
+  },
+  "jev_ms": 356,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "The question asks for the likelihood of a future adoption within a week of today (2024-12-18) for animal A913354, which is in the table, and the intake and outcome history can be used to learn that outcome.",
+  "claude_ms": 2321,
+  "claude_tok": 873,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.79,
+   "which": 0.07,
+   "column": 0.56,
+   "clear": 0.84
+  },
+  "j2_ms": 177
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "A909180's adoption chances?",
+  "label": "predict",
+  "tag": "implicit-id",
+  "keyword": "predict",
+  "jev": "predict",
+  "jev_conf": 0.45,
+  "jev_p": {
+   "lookup": 0.09,
+   "predict": 0.59,
+   "clarify": 0.25,
+   "missing": 0.07
+  },
+  "jev_ms": 331,
+  "jev_bare": "predict",
+  "claude": "predict",
+  "claude_reason": "A909180 is in the table and 'adoption chances' asks for a probability of a future outcome, which can be learned from the historical intake and outcome data.",
+  "claude_ms": 2513,
+  "claude_tok": 894,
+  "claude_bare": "predict",
+  "j2": {
+   "future": 0.74,
+   "which": 0.06,
+   "column": 0.3,
+   "clear": 0.39
+  },
+  "j2_ms": 257
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Was A904043 adopted before 1 December?",
+  "label": "lookup",
+  "tag": "flip-id",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.97,
+  "jev_p": {
+   "lookup": 0.98,
+   "predict": 0.01,
+   "clarify": 0.0,
+   "missing": 0.01
+  },
+  "jev_ms": 153,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "A904043 matches a single row in the table, and 1 December 2024 is before the data's last date of 2024-12-18, so whether it was adopted by then can be read from its outcome_type and outcome_date.",
+  "claude_ms": 1039,
+  "claude_tok": 725,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.15,
+   "which": 0.06,
+   "column": 0.95,
+   "clear": 0.97
+  },
+  "j2_ms": 149
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Did A915495 get adopted in the week of 25 November?",
+  "label": "lookup",
+  "tag": "flip-id",
+  "keyword": "lookup",
+  "jev": "lookup",
+  "jev_conf": 0.99,
+  "jev_p": {
+   "lookup": 0.99,
+   "predict": 0.0,
+   "clarify": 0.0,
+   "missing": 0.01
+  },
+  "jev_ms": 149,
+  "jev_bare": "lookup",
+  "claude": "lookup",
+  "claude_reason": "The week of 25 November 2024 is before the data's last date of 2024-12-18, and A915495 matches one row, so its outcome_type and outcome_date can be read directly.",
+  "claude_ms": 2060,
+  "claude_tok": 840,
+  "claude_bare": "lookup",
+  "j2": {
+   "future": 0.09,
+   "which": 0.07,
+   "column": 0.95,
+   "clear": 0.96
+  },
+  "j2_ms": 155
+ },
+ {
+  "file": "shelter_2024.csv",
+  "q": "Does A874417 get adopted in the week of 23 December?",
+  "label": "predict",
+  "tag": "flip-id",
+  "keyword": "lookup",
+  "jev": "predict",
+  "jev_conf": 0.68,
+  "jev_p": {
+   "lookup": 0.19,
+   "predict": 0.76,
+   "clarify": 0.03,
+   "missing": 0.02
+  },
+  "jev_ms": 176,
+  "jev_bare": "lookup",
+  "claude": "predict",
+  "claude_reason": "The week of 23 December is after the data's last date of 2024-12-18, so this is a future outcome for animal A874417, which is in the table, and the table's intake and outcome history can be used to forecast it.",
+  "claude_ms": 3451,
+  "claude_tok": 727,
+  "claude_bare": "clarify",
+  "j2": {
+   "future": 0.93,
+   "which": 0.06,
+   "column": 0.91,
+   "clear": 0.96
+  },
+  "j2_ms": 165
+ }
+]

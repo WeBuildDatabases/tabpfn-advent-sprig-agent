@@ -1,0 +1,6 @@
+.sprig_cache/
+data_*.csv
+sonoma.csv
+*.parquet
+__pycache__/
+.env
