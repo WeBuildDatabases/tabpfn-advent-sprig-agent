@@ -14,7 +14,7 @@ Tap "Was Lanxton adopted in November?" Jev is 37% sure, so Spot goes to Claude, 
 Tap "Will Luna be adopted soon?" "There are 201 Lunas. Sprig asks which one instead of guessing."
 
 **1:30–2:10 It's real (terminal).**
-Run `python -m sprig data_sonoma.csv "Which dogs are most likely to go home before Christmas?"`. Show the trace lines: data check, Jev 88%, the forecast set-up and the dropped columns, TabPFN-4 trained on 102,017 rows in 8 s, then the answer.
+Run `python -m sprig data/sonoma_2026-12-13.csv "Which dogs are most likely to go home before Christmas?"`. Show the trace lines: data check, Jev 88%, the forecast set-up and the dropped columns, TabPFN-4 trained on 102,017 rows in 8 s, then the answer.
 Then run the November lookup and show the SQL.
 
 **2:10–2:40 Honest results (page, results tab).**

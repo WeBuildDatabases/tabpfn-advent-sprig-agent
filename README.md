@@ -27,11 +27,11 @@ Real routing decisions on Sonoma County's shelter data, which runs through 11 De
 
 ```
 pip install -r requirements.txt          # Python 3.10+
-python fetch_sonoma.py                   # saves Sonoma County's public table to data_sonoma.csv
 export ANTHROPIC_API_KEY=... TABPFN_ACCESS_TOKEN=...      # see the key table below
-python -m sprig data_sonoma.csv "Which dogs are most likely to go home before Christmas?"
-python -m sprig data_sonoma.csv "How many animals were adopted in November 2026?"
-python -m sprig data_sonoma.csv "Will Luna be adopted soon?"
+python -m sprig data/sonoma_2026-12-13.csv "Which dogs are most likely to go home before Christmas?"
+python -m sprig data/sonoma_2026-12-13.csv "How many animals were adopted in November 2026?"
+python -m sprig data/sonoma_2026-12-13.csv "Will Luna be adopted soon?"
+python -m sprig data/sonoma_2026-12-13.csv "Will Lanxton be adopted before Christmas?" --engine lgbm   # free, no TabPFN credits
 ```
 
 | Key | What it is for | Needed? | Where to get it |
@@ -40,10 +40,13 @@ python -m sprig data_sonoma.csv "Will Luna be adopted soon?"
 | `TABPFN_ACCESS_TOKEN` | TabPFN-4 forecasts | Yes, unless you pass `--engine lgbm` | [Prior Labs](https://ux.priorlabs.ai) |
 | `TYPESAFE_API_KEY` | Jev, the fast first-pass router | No. Without it, Claude routes every question (91% in our test). | [typesafe.ai](https://typesafe.ai) |
 
+`data/sonoma_2026-12-13.csv` is the Sonoma County table as downloaded on 13 Dec 2026 (records to 11 Dec), so every example here can be reproduced. `python fetch_sonoma.py` downloads today's version to `data_sonoma.csv`.
+
 Options:
 
 - `--engine lgbm` swaps TabPFN-4 for a free offline LightGBM stand-in, so you can test without TabPFN credits.
 - `--max-train N` caps the training rows to bound TabPFN credits. A full Sonoma forecast costs about 27,000 credits and takes about 8 seconds.
+- `--budget N` stops before any TabPFN-4 run whose quote is over N credits (default 60,000). The quote is free and printed every time.
 - `--json` prints the full trace: the data check, Jev's confidence, Claude's reason, the SQL or forecast set-up, and the answer.
 - Forecasts are cached in `.sprig_cache/`, so asking the same question of the same file again costs no TabPFN credits. Routing and the answer still call Jev and Claude.
 
@@ -63,10 +66,21 @@ The Sonoma feed updates daily, so animals in the examples (like Lanxton) will le
 
 ### Checks before TabPFN-4 runs
 
-- The forecast set-up lists every dropped column with a reason, and the trace shows it.
-- Training rows can be capped with `--max-train`, and `sprig/forecast.py` has an `estimate()` helper that asks the TabPFN API for the credit cost before fitting.
-- Categorical columns are limited to their 40 most common values, and missing dates are filled with the median so a blank can't stand in for the outcome.
-- Sprig calls TabPFN-4 through the `tabpfn-client` Python SDK, not the TabPFN MCP server. The SDK gives access to TabPFN-4 and categorical feature handling.
+- **Does it suit TabPFN-4?** Sprig checks the task (binary, multiclass or regression), the number of classes, the training rows against a 50,000-row guard and the columns against a 500-column guard (both configurable with `SPRIG_MAX_ROWS` and `SPRIG_MAX_FEATURES`), very rare outcomes, and whether any open records match the question. It prints the result as a `fit check:` line.
+- **What will it cost?** Sprig asks the TabPFN API for a free quote before fitting and stops if it is over `--budget`.
+- **Leaky columns.** The forecast set-up lists every dropped column with a reason, and the trace shows it. Missing dates are filled with the median so a blank can't stand in for the outcome. Categorical columns are limited to their 40 most common values.
+- **Past dates.** If the forecast set-up comes back with a horizon that has already passed, Sprig switches to a lookup.
+
+### What a forecast answer contains
+
+- **Why this route.** A `why:` line built from the data check (dates before or after the last date, name and ID matches) and the router's own output: Jev's confidence and runner-up, or Claude's one-sentence reason.
+- **TabPFN-4's odds** for each record, read as a ranking.
+- **Uncertainty.** A second opinion from a LightGBM check model trained on the same rows. For group questions, the expected count with a 90% range.
+- **What mattered.** The three features that moved each record's odds most, and which way. TabPFN-4 doesn't return feature attributions, so these come from the check model and are labelled that way.
+
+### How Sprig calls TabPFN-4
+
+Through the official `tabpfn-client` Python SDK, which serves TabPFN-4 with categorical feature handling and free cost quotes. For Claude Code users, [`skills/sprig/SKILL.md`](skills/sprig/SKILL.md) packages Sprig as a skill: the agent runs `python -m sprig … --json` and reads the trace.
 
 ## Full results
 
@@ -102,7 +116,9 @@ The forecast path handles stay-style tables: a start date, an end date that is b
 | Path | What it is |
 |---|---|
 | `sprig/` | The agent: `check.py` (data check), `route.py` (Jev and Claude), `lookup.py` (SQL), `forecast.py` (snapshots and TabPFN-4), `agent.py` (ties them together), `llm.py` (API clients) |
-| `fetch_sonoma.py` | Downloads the Sonoma table |
+| `data/` | The Sonoma table as downloaded on 13 Dec 2026 |
+| `fetch_sonoma.py` | Downloads today's Sonoma table |
+| `skills/sprig/` | Sprig as a Claude Code skill |
 | `routing/` | The 77-question routing test and its scores |
 | `sonoma_backtest/` | The two-year forecast test |
 | `austin_first_run/` | The first TabPFN-4 run, on Austin data |
@@ -118,4 +134,4 @@ Video link coming soon. The script and shot list are in [`docs/video-script.md`]
 - Sonoma County Animal Shelter Intake and Outcome, Sonoma County Open Data (dataset [924a-vesw](https://data.sonomacounty.ca.gov/Government/Animal-Shelter-Intake-and-Outcome/924a-vesw)).
 - Austin Animal Center Intakes and Outcomes, City of Austin Open Data. `routing/shelter_2024.csv` is a 2024 extract.
 
-MIT licensed. Fonts in `docs/` are Libre Caslon Text and Pinyon Script, both under the SIL Open Font License.
+Code licensed under the Apache License 2.0 (see `LICENSE`). The Sonoma data is public open data from Sonoma County. Fonts in `docs/` are Libre Caslon Text and Pinyon Script, both under the SIL Open Font License.

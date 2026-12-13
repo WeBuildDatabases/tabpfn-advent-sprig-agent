@@ -61,6 +61,15 @@ def check(df, question, path_label):
                 waiting = int(df.loc[hit, end_col].isna().sum()) if end_col else 0
                 facts["matches"].append({"name": w, "n": int(hit.sum()), "open": waiting})
                 lines.append(f"'{w}' matches {int(hit.sum())} record(s); {waiting} still open (no {end_col} yet).")
+                start_col = next((c for c in dcols if re.search('intake|start|open|created', c, re.I)), None)
+                if int(hit.sum()) == 1 and start_col and end_col:
+                    r0 = df.loc[hit].iloc[0]
+                    st = str(r0[start_col])[:10]
+                    if pd.isna(r0[end_col]):
+                        lines.append(f"'{w}' started on {st} and is still open today: no outcome has happened yet, "
+                                     f"so any past period shows no outcome for it.")
+                    else:
+                        lines.append(f"'{w}' started on {st} and ended on {str(r0[end_col])[:10]}.")
     if id_col:
         for aid in re.findall(r"\b[A-Z]\d{5,7}\b", question):
             hit = df[id_col] == aid
