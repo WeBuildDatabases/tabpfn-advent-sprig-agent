@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sprig: Santa’s Second List | Winter Almanac</title>
-<meta name="claude:search" content="A work-in-progress contest page for a predictive agent that answers questions about an animal shelter's records: it tells lookups from predictions, sends predictions to TabPFN, and lists which animals most need a spotlight before Christmas. It shows an illustrated walk-through, first fit-test results on public shelter data, and the build plan with pending sections. Styled as a Winter Almanac with a spruce masthead and a parchment cover with a snowy workshop.">
+<meta name="claude:search" content="Contest page for Sprig, a predictive agent that answers questions about an animal shelter's records. It tells lookups from predictions and sends predictions to TabPFN-4. It includes a replay of six routed questions, a graded Christmas 2026 forecast for 165 animals, test results and how the agent works.">
 <style>
 @font-face{font-family:"Libre Caslon Text";font-weight:400;font-display:swap;src:url(caslon-regular.woff2) format("woff2")}
 @font-face{font-family:"Libre Caslon Text";font-weight:700;font-display:swap;src:url(caslon-bold.woff2) format("woff2")}
@@ -221,7 +221,7 @@ body .reply #sign{color:#ffdf9b;font:700 23px var(--serif);margin-bottom:10px}
 body .reply #sign{margin-bottom:6px;font-size:21px}
 .legend{font-size:14px;color:var(--mute)}
 @media(max-width:750px){#trail{gap:1%;margin-top:100px}.stop strong{font:700 clamp(10px,2.95vw,16px) var(--sans)}.stop span{font-size:11px;line-height:1.15}.stop{display:grid;align-content:center;height:65px;padding:0 1px}#yard #dog{width:20%;max-width:95px;bottom:81px}#qb{font-size:16px}#qsel{flex-basis:100%;width:100%}.desk .askbar button{flex:1}.desk>div+div{margin-top:12px}}
-</style></head><body><header class="mast"><div class="inner"><div class="brand"><svg width="38" height="42" viewBox="0 0 40 44" aria-hidden="true"><path fill="#ffdf9b" d="M20 0l3 6 6 1-5 4 1 6-5-3-5 3 1-6-5-4 6-1Z"/><path fill="#fffaf0" d="M20 17L8 26h5L3 35h14v6h6v-6h14L27 26h5Z"/></svg>Winter Almanac</div><nav class="links" aria-label="Winter Almanac pages"><a href="https://webuilddatabases.github.io/will_it_snow_for_the_holidays_2026-/">White Christmas</a><a href="https://webuilddatabases.github.io/autofit-snow-fall/">Snow Showdown</a><a href="https://webuilddatabases.github.io/tabpfn-advent-thinking-budget/">Thinking Budget</a><a href="https://webuilddatabases.github.io/tabpfn-advent-sprig-agent/" aria-current="page">Sprig</a></nav></div></header><main><div class="cover"><div class="inner"><div class="issue">Door 10 &nbsp; / &nbsp; Best predictive agent &nbsp; / &nbsp; built on TabPFN-4</div><h1>Santa’s Second List</h1><p>Santa has a list of children waiting for presents. Sprig, the elf who helps shelter dogs find families, has a second list. With two weeks until Christmas, he and Spot, his Dalmatian, are checking it twice.</p><p class="what">Sprig is an agent. He looks up what is already in the shelter's records, and asks TabPFN-4 to predict what hasn't happened yet.</p></div><svg class="elf" viewBox="0 0 310 320" aria-hidden="true">
+</style><style>.grade{background:#fff;border:1px solid var(--rule);border-radius:6px;padding:16px 18px 12px;margin:18px 0}.gtop{display:grid;grid-template-columns:8.5em minmax(0,1fr) auto;gap:18px;align-items:center}.gtop label{margin:0;font:700 19px var(--serif)!important;color:var(--pine)}body .wrap .gtop input{border:0!important;padding:0;accent-color:var(--cran);cursor:pointer;min-height:36px}.gcount{font:15px var(--sans);text-align:right}.gcount b{font:700 30px/1 var(--serif);color:var(--cran)}.gcount span{display:block;font-size:13px;color:var(--mute)}#dots{display:block;width:100%;height:auto}#dots circle{stroke-width:1.2}#dots .wt{fill:#e3ebe6;stroke:#8aa397}#dots .ad{fill:#f0b429;stroke:#7a4a08}#dots .ot{fill:#fff;stroke:#c3cec8;stroke-dasharray:2 2}#dots text{font:14px var(--sans);fill:#40524a}#dots .hd{font:700 17px var(--serif);fill:#143e33}.gkey{display:flex;gap:22px;font:14px var(--sans);color:#40524a;flex-wrap:wrap}.gkey i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px;border:1.2px solid #8aa397;background:#e3ebe6}.gkey .ad{background:#f0b429;border-color:#7a4a08}.gkey .ot{background:#fff;border:1.2px dashed #a9b8b0}#quarters{max-width:640px}@media(max-width:600px){.gtop{grid-template-columns:minmax(0,1fr) auto}.gtop input{grid-column:1/-1;order:3}#dots text{font-size:22px}#dots .hd{font-size:19px}}@media(max-width:750px){.links{grid-template-columns:repeat(2,1fr)!important;justify-items:center}}</style></head><body><header class="mast"><div class="inner"><div class="brand"><svg width="38" height="42" viewBox="0 0 40 44" aria-hidden="true"><path fill="#ffdf9b" d="M20 0l3 6 6 1-5 4 1 6-5-3-5 3 1-6-5-4 6-1Z"/><path fill="#fffaf0" d="M20 17L8 26h5L3 35h14v6h6v-6h14L27 26h5Z"/></svg>Winter Almanac</div><nav class="links" aria-label="This entry"><a href="https://webuilddatabases.github.io/tabpfn-advent-sprig-agent/" aria-current="page">Sprig</a><a href="https://github.com/WeBuildDatabases/tabpfn-advent-sprig-agent">Code and README</a></nav></div></header><main><div class="cover"><div class="inner"><div class="issue">Door 10 &nbsp; / &nbsp; Best predictive agent &nbsp; / &nbsp; built on TabPFN-4</div><h1>Santa’s Second List</h1><p>Santa has a list of children waiting for presents. Sprig the elf helps shelter dogs find families. He keeps a second list. Two weeks before Christmas he and Spot the Dalmatian checked it twice.</p><p class="what">Sprig is an agent. He looks up what is already in the shelter's records. He asks TabPFN-4 to predict what hasn't happened yet.</p></div><svg class="elf" viewBox="0 0 310 320" aria-hidden="true">
 <path fill="#103c34" d="M20 320Q26 222 100 209L186 210Q263 223 271 320"/>
 <path fill="#673d29" d="M57 196Q30 112 102 104T212 183Q228 230 172 235L92 231Q42 235 57 196"/>
 <path fill="#f3b680" d="M81 166Q72 227 142 232Q210 229 203 153L196 117L83 114Z"/>
@@ -239,10 +239,10 @@ body .reply #sign{margin-bottom:6px;font-size:21px}
 <path d="M73 210Q125 244 213 205L221 232Q161 271 61 240Z" fill="#b72d26"/>
 <g transform="rotate(-11 198 272)"><rect x="121" y="242" width="157" height="100" fill="#fff4d7"/><path d="M122 242L201 298L277 243" stroke="#e1bf93" stroke-width="4" fill="none"/><circle cx="201" cy="295" r="15" fill="#b62723"/></g>
 <g fill="#96271f"><ellipse cx="116" cy="301" rx="33" ry="32"/><ellipse cx="140" cy="285" rx="14" ry="19"/><ellipse cx="270" cy="278" rx="28" ry="33"/><ellipse cx="247" cy="267" rx="13" ry="18"/></g></svg></div>
-<nav class="chapter" aria-label="Sections"><a href="#view0">Meet Sprig</a><a href="#view1">Test results</a><a href="#view2">How it works</a></nav>
+<nav class="chapter" aria-label="Sections"><a href="#view0">Meet Sprig</a><a href="#view3">Christmas graded</a><a href="#view1">Test results</a><a href="#view2">How it works</a></nav>
 <div class="view" id="view0"><section id="ask" class="band"><div class="wrap">
 <div class="desk"><div><div class="issue">Sonoma County animal shelter &nbsp; / &nbsp; December 11, 2026</div><h2>“Fetch the answer, Spot!”</h2>
-<p>Ask a chatbot "Will Lanxton be adopted before Christmas?" and it makes something up. Sprig checks the records first. Tap a question and watch Spot carry it: Jev picks the route in about a fifth of a second, Claude steps in when Jev isn't sure, and TabPFN-4 makes the forecast.</p><div class="qs" id="qs" role="group" aria-label="Six questions to ask Sprig"></div>
+<p>Ask a chatbot "Will Lanxton be adopted before Christmas?" and it makes something up. Sprig checks the records first. Tap a question and watch Spot carry it. Jev picks the route in about a fifth of a second. Claude steps in when Jev isn't sure. TabPFN-4 makes the forecast.</p><div class="qs" id="qs" role="group" aria-label="Six questions to ask Sprig"></div>
 </div>
 <div><div class="yard" id="yard"><div id="qb"></div><div id="trail"><div class="stop"><strong>Start</strong><span>Check file</span></div><div class="stop"><strong>Jev</strong><span>Choose route</span></div><div class="stop"><strong>Claude</strong><span>Review</span></div><div class="stop"><strong>TabPFN‑4</strong><span>Forecast</span></div><div class="stop"><strong>Answer</strong><span>Deliver</span></div></div><div id="dog" class="dogwrap"><svg viewBox="0 0 200 150" width="170" height="128" aria-label="Spot the Dalmatian">
 <g class="tail"><path d="M40 78 Q14 60 18 38" stroke="#2b2b2b" stroke-width="13" fill="none" stroke-linecap="round"/><path d="M40 78 Q14 60 18 38" stroke="#fbfaf5" stroke-width="8" fill="none" stroke-linecap="round"/><circle cx="21" cy="52" r="3" fill="#1d1d1d"/><circle cx="19" cy="40" r="3.4" fill="#1d1d1d"/></g>
@@ -263,7 +263,7 @@ body .reply #sign{margin-bottom:6px;font-size:21px}
 <path class="tongue" d="M154 79 q2 10 6 0" fill="#e26b6b"/>
 <path d="M112 84 Q138 96 166 84" stroke="#a32b29" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="140" cy="96" r="5" fill="#ffdf9b"/></g>
 <g class="mail"><rect x="144" y="79" width="49" height="32" rx="2" fill="#fff6d8" stroke="#b88e58"/><path d="M144 79L169 98L193 79" fill="none" stroke="#b88e58"/><circle cx="169" cy="97" r="4" fill="#ac2820"/></g></svg></div></div><div class="reply" aria-live="polite"><h3 id="sign"></h3><div id="verdict"></div></div></div></div>
-<p class="legend">Six questions, all routed correctly. Jev and Claude replay their recorded calls. The questions are about Sonoma County's shelter, whose public records run to 11 Dec 2026. TabPFN-4's odds come from one real run on 13 Dec 2026, and we grade them on 26 December. Nothing runs live on this page.</p><div class="strip"><div><b>165</b><span>animals in care on 11 Dec 2026</span></div><div><b>0.76</b><span>TabPFN-4 AUC on two years it never saw</span></div><div><b>26 Dec</b><span>the day we grade its Christmas forecast</span></div></div><details class="timing" open><summary>Follow the decision and replay times</summary><p id="reason"></p><div class="lanes">
+<p class="legend">Six questions. All routed correctly. Jev and Claude replay their recorded calls. The records are from Sonoma County's shelter and stop on 11 Dec 2026. TabPFN-4's odds come from one real run on 13 Dec 2026. Nothing runs live on this page. <a href="#view3">See how the forecast turned out.</a></p><div class="strip"><div><b>165</b><span>animals in care on 11 Dec 2026</span></div><div><b>0.76</b><span>TabPFN-4 AUC on two years it never saw</span></div><div><b>30</b><span>adopted by Christmas. TabPFN-4 expected about 35</span></div></div><details class="timing" open><summary>Follow the decision and replay times</summary><p id="reason"></p><div class="lanes">
 <div class="lane"><span class="who">Data check</span><div class="track"><div class="fill dc" id="fd"></div></div><span class="t" id="td">&nbsp;</span></div>
 <div class="lane"><span class="who">Jev</span><div class="track"><div class="fill jv" id="fj"></div></div><span class="t" id="tj">&nbsp;</span></div>
 <div class="lane"><span class="who">Claude</span><div class="track"><div class="fill cl" id="fc"></div></div><span class="t" id="tc">&nbsp;</span></div>
@@ -272,17 +272,29 @@ body .reply #sign{margin-bottom:6px;font-size:21px}
 </div></section><section class="band alt" id="routes"><div class="wrap">
 <p class="kicker">The routing</p>
 <h2>Four answers, not two</h2>
-<p>Sprig first compares the question's date with the last date in the file, and checks whether the thing asked about can be read or built from the columns. Then Jev, a small decision model from TypeSafe, picks a route and gives the odds for each. If Jev isn't sure, Sprig asks instead of guessing.</p>
+<p>Sprig first compares the question's date with the last date in the file. Then Jev picks a route and gives the odds for each. Jev is a small decision model from TypeSafe. When Jev is under 80% sure Claude makes the call.</p>
 <div class="routes">
 <div><b>Look it up</b><p>The answer is already in the records. Sprig shows the query it ran.</p><q>"How many cats came in last week?"</q></div>
-<div class="hot"><b>Predict</b><p>The answer doesn't exist yet. TabPFN, through Prior Labs' MCP server, gives a probability and its reasons.</p><q>"Will Spot be adopted before Christmas?"</q></div>
-<div><b>Ask first</b><p>The question could mean two things, so Sprig says which readings it sees.</p><q>"Which dogs need the most help?"</q></div>
+<div class="hot"><b>Predict</b><p>The answer doesn't exist yet. TabPFN-4 gives the odds. A check model shows what mattered.</p><q>"Will Spot be adopted before Christmas?"</q></div>
+<div><b>Ask first</b><p>The question could mean two things, so Sprig asks one specific question.</p><q>"Which dogs need the most help?"</q></div>
 <div><b>Say what's missing</b><p>Neither the records nor a prediction can answer it, so Sprig says what data would.</p><q>"Which toys will run out before the 24th?" (no stock column)</q></div>
 </div>
+</div></section></div><div class="view" id="view3" hidden><section class="band" id="graded"><div class="wrap">
+<p class="kicker">Graded 29 December 2026</p>
+<h2>Christmas came. We checked the list.</h2>
+<p>Each dot is one of the 165 animals in care on 11 December. Further right means TabPFN-4 gave it better odds of adoption by Christmas. Drag the date and watch who was adopted.</p>
+<div class="grade"><div class="gtop"><label for="gday" id="glab">11 December</label><input id="gday" type="range" min="11" max="25" step="1" value="25"><div class="gcount"><b id="gn">30</b> adopted <span>TabPFN-4 expected 35</span></div></div>
+<svg id="dots" viewBox="0 0 900 330" role="img" aria-label="165 dots placed by TabPFN-4's odds. 23 of the 83 animals in the top half were adopted by Christmas and 7 of the 82 in the bottom half."></svg>
+<div class="gkey"><span><i class="ad"></i>Adopted</span><span><i class="wt"></i>Still in care</span><span><i class="ot"></i>Left another way</span></div></div>
+<p>The ranking held up. The top half of the list had 23 adoptions and the bottom half had 7. The lowest quarter had none. The total came close too. TabPFN-4 expected 34.5 adoptions and 30 happened.</p>
+<div class="scroll" tabindex="0"><table id="quarters"><thead><tr><th>Animals by TabPFN-4's odds</th><th>In care</th><th>Expected</th><th>Adopted</th></tr></thead><tbody>
+<tr><td>Highest quarter</td><td>42</td><td>20.2</td><td>10</td></tr><tr><td>Second quarter</td><td>41</td><td>10.1</td><td>13</td></tr><tr><td>Third quarter</td><td>41</td><td>3.8</td><td>7</td></tr><tr><td>Lowest quarter</td><td>41</td><td>0.4</td><td>0</td></tr></tbody></table></div>
+<div class="limit" id="miss"><h3>Where it missed</h3><p>The very top ran too hot. Half as many were adopted there as TabPFN-4 expected. Its top three dogs were all still in care. So was Lanxton at 49%. Read the odds as a ranking and not a promise.</p></div>
+<p style="color:var(--mute);font-size:15px">AUC on these 165 animals was 0.69 for both TabPFN-4 and LightGBM. That is below the 0.76 in the two-year test. "Left another way" includes animals returned to their owners or moved to partner groups. Outcomes come from Sonoma County's table as downloaded on 29 December. Its latest outcome was on 24 December. Late entries could still change a few. You can rerun the grade with <code>sample_output/grade_christmas.py</code>.</p>
 </div></section></div><div class="view" id="view1" hidden><section class="band"><div class="wrap summary"><div class="figs">
 <div><div class="big">165</div><span>animals in care at Sonoma County's shelter on 11 Dec 2026, the last day in its public records</span></div>
 <div><div class="big">0.76</div><span>how well TabPFN-4 ranked who got adopted within two weeks, on two years it never saw (AUC; 0.5 is a coin flip)</span></div>
-<div><div class="big">26 Dec</div><span>when we check this Christmas's forecast against what actually happened</span></div>
+<div><div class="big">30</div><span>animals adopted by Christmas. TabPFN-4 expected about 35. <a href="#view3">See the grade</a></span></div>
 </div></div></section><section class="band" id="sonoma"><div class="wrap">
 <p class="kicker">Live forecast, 13 December 2026</p>
 <h2>Sonoma County: a real Christmas forecast</h2>
@@ -315,7 +327,7 @@ body .reply #sign{margin-bottom:6px;font-size:21px}
 <div><span>Intake type</span><i style="width:10%"></i><em>4%</em></div>
 <div><span>Colour</span><i style="width:10%"></i><em>4%</em></div>
 </div>
-<p style="color:var(--mute);font-size:15px">Share of LightGBM's split gain. This explains LightGBM, not TabPFN; Sprig will report TabPFN's own.</p>
+<p style="color:var(--mute);font-size:15px">Share of LightGBM's split gain. This explains LightGBM and not TabPFN-4. Sprig labels these reasons as coming from the check model.</p>
 </div><div>
 <h3>A twist on our snow finding</h3>
 <p>In our snow entry, the freshest 100,000 days beat 10 million. Here it's the other way round: the most history wins, and the latest 10,000 weeks do worse than the average rate. Adoption patterns seem steadier year to year than winters are. That makes this a better fit for TabPFN-4's big context than snow was.</p>
@@ -334,15 +346,15 @@ body .reply #sign{margin-bottom:6px;font-size:21px}
 <tr><td>Claude with the data check</td><td class="better">91%</td><td class="better">94%</td><td>1.4 s</td></tr>
 <tr><td><strong>Jev first, Claude when Jev is under 80% sure</strong></td><td class="better"><strong>90%</strong></td><td>&nbsp;</td><td>Claude needed on 34 of 77</td></tr>
 </tbody></table></div>
-<p>The plan for Sprig: Jev answers the confident cases in a sixth of a second and shows its odds; Claude takes the rest. None of the routers with the data check sent a future question to the records, the mistake the brief describes.</p>
+<p>In Sprig Jev answers the confident cases in a sixth of a second and shows its odds. Claude takes the rest. None of the routers with the data check sent a future question to the records, the mistake the brief describes.</p>
 <div class="limit"><h3>A correction we made after seeing the results</h3><p>Both routers asked "which one?" for 13 questions we had marked as plain lookups or predictions. They were right: 14 animals in the 2024 table are called Chloe and 5 are called Rocket. We relabelled those 13 as "ask first" and added 9 versions using animal IDs. The scores above use the corrected labels. We wrote the questions ourselves, so this is a first check, not a benchmark.</p></div>
 </div></section>
 
 <section class="band alt" id="honest"><div class="wrap">
 <p class="kicker">The honest part</p>
-<h2>What this test doesn't show yet</h2>
+<h2>What this test doesn't show</h2>
 <ul>
-<li><strong>The signal is modest.</strong> An AUC of 0.73 ranks well but is far from sure. Sprig's answers will come with plain-language odds, not verdicts.</li>
+<li><strong>The signal is modest.</strong> An AUC of 0.73 ranks well but is far from sure. Sprig's answers come with odds and not verdicts.</li>
 <li><strong>The data stops in May 2025.</strong> Austin's public feed hasn't updated since then, so the live demo now uses Sonoma County's shelter feed, whose records run to 11 December 2026.</li>
 <li><strong>The label is a choice we made.</strong> Adopted within 7 days counts adoptions only. Transfers to partner groups and returns to owners count as "not adopted that week", though both can be good outcomes.</li>
 <li><strong>Stays over a year are left out</strong>, and each intake is paired with the animal's next outcome before its next intake.</li>
@@ -354,7 +366,7 @@ body .reply #sign{margin-bottom:6px;font-size:21px}
 <div class="view" id="view2" hidden><section class="band" id="walk"><div class="wrap">
 <p class="kicker">Illustrated walk-through</p>
 <h2>How Sprig answers one volunteer's question</h2>
-<p>A mock-up of the finished agent. Spot and the percentages are made up to show the flow; the real answers come once the agent is built.</p>
+<p>An illustration of the flow. Spot and the percentages are made up. For real answers <a href="#view0">tap a question on the first tab</a>.</p>
 <div class="sketchbox"><svg viewBox="0 0 1100 700" width="100%" role="img" aria-labelledby="skt">
 <title id="skt">Sketch: a question goes through three checks, takes one of four routes, and returns an answer card; on 26 Dec the same question becomes a lookup and the agent grades itself.</title>
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#536762"/></marker></defs>
@@ -373,7 +385,7 @@ body .reply #sign{margin-bottom:6px;font-size:21px}
 <text class="s" x="346" y="98">about 19–25 Dec. The answer doesn't exist yet.</text>
 <rect x="330" y="122" width="390" height="62" rx="6" fill="#fff" stroke="#143e33"/>
 <text class="s" x="346" y="148"><tspan font-weight="700">What target?</tspan> None in the file. Built one:</text>
-<text class="s" x="346" y="170">"adopted within 7 days", as SQL you confirm.</text>
+<text class="s" x="346" y="170">"adopted within 7 days". Shown in the trace.</text>
 <rect x="330" y="194" width="390" height="62" rx="6" fill="#fff" stroke="#143e33"/>
 <text class="s" x="346" y="220"><tspan font-weight="700">Fits TabPFN?</tspan> 41k rows, 12 columns, yes/no.</text>
 <text class="s" x="346" y="242">Dropped "outcome_subtype": it leaks the answer.</text>
@@ -382,7 +394,7 @@ body .reply #sign{margin-bottom:6px;font-size:21px}
 <text class="h" x="770" y="34">3  Jev picks one of four routes</text>
 <g>
 <rect x="770" y="50" width="310" height="46" rx="6" fill="#e7ece8"/><text class="s" x="786" y="72"><tspan font-weight="700">Lookup</tspan> · answer is in the records</text><text class="sm" x="786" y="89">SQL shown, no TabPFN-4 call</text>
-<rect x="770" y="104" width="310" height="46" rx="6" fill="#143e33"/><text class="s w" x="786" y="126"><tspan font-weight="700" class="w">Predict</tspan> · TabPFN-4 via MCP server</text><text class="sm" x="786" y="143" fill="#ffdf9b" style="fill:#ffdf9b">Jev: 91% predict, 6% clarify, 3% lookup</text>
+<rect x="770" y="104" width="310" height="46" rx="6" fill="#143e33"/><text class="s w" x="786" y="126"><tspan font-weight="700" class="w">Predict</tspan> · TabPFN-4 via its Python client</text><text class="sm" x="786" y="143" fill="#ffdf9b" style="fill:#ffdf9b">Jev: 91% predict, 6% clarify, 3% lookup</text>
 <rect x="770" y="158" width="310" height="46" rx="6" fill="#e7ece8"/><text class="s" x="786" y="180"><tspan font-weight="700">Clarify</tspan> · "3 animals are called Spot"</text><text class="sm" x="786" y="197">asks which one, explains why</text>
 <rect x="770" y="212" width="310" height="46" rx="6" fill="#e7ece8"/><text class="s" x="786" y="234"><tspan font-weight="700">Say what's missing</tspan> · can't answer</text><text class="sm" x="786" y="251">e.g. "run out" needs a stock column</text>
 </g>
@@ -418,35 +430,23 @@ body .reply #sign{margin-bottom:6px;font-size:21px}
 <text class="s" x="600" y="652">Lowest chance of a home by Christmas, with reasons.</text>
 <text class="sm" x="600" y="672">Ranks animals for help; never shows outcomes other than homes.</text>
 </svg></div>
-</div></section><section class="band" id="demo"><div class="wrap"><div class="two">
-<div><p class="kicker">The demo</p><h2>Sprig on 18 and 26 December</h2><div class="pending"><b>Pending</b><p>A recorded session: one lookup, one prediction, one question Sprig asks about, and the 26 December grading. Built after the agent works end to end.</p></div></div>
-<div><p class="kicker">The volunteer's list</p><h2>Who needs the spotlight this week</h2><div class="pending"><b>Pending</b><p>The animals least likely to find a home by Christmas without help, each with its reasons. It counts adoptions only and never shows other outcomes.</p></div></div>
-</div></div></section><section class="band" id="build"><div class="wrap">
+</div></section><section class="band" id="build"><div class="wrap">
 <p class="kicker">The parts</p>
 <h2>From a question and a CSV to an answer</h2>
 <div class="steps">
 <div class="step"><span>1</span><span><b>Read the file.</b> Any table works. For the shelter, intakes and outcomes are paired into stays, then into one row per animal per week.</span></div>
-<div class="step"><span>2</span><span><b>Check the question's date and target.</b> Compare it with the file's last date, and find or build the column it asks about. A built target is shown as a query for the user to confirm.</span></div>
-<div class="step"><span>3</span><span><b>Route with Jev.</b> Jev gives odds for look up, predict, ask first and say what's missing. Claude stands in when no Jev key is set.</span></div>
+<div class="step"><span>2</span><span><b>Check the question's date and target.</b> Compare it with the file's last date, and find or build the column it asks about. A built target is written out in the trace.</span></div>
+<div class="step"><span>3</span><span><b>Route with Jev.</b> Jev gives odds for look up, predict, ask first and say what's missing. Claude decides when Jev is under 80% sure or when no Jev key is set.</span></div>
 <div class="step"><span>4</span><span><b>Check the data fits TabPFN.</b> Row and column limits, yes/no or a number, and columns that give the answer away, which are dropped and named.</span></div>
-<div class="step"><span>5</span><span><b>Call TabPFN-4 through Prior Labs' MCP server,</b> packaged as a Claude Code skill so another elf can drop it into their own project.</span></div>
-<div class="step"><span>6</span><span><b>Answer like a person.</b> The odds in words, what mattered most, and how often calls like this came true on past weeks.</span></div>
+<div class="step"><span>5</span><span><b>Call TabPFN-4.</b> Sprig uses the official Python client and gets a free cost quote first. A Claude Code skill lets another elf drop Sprig into their own project.</span></div>
+<div class="step"><span>6</span><span><b>Answer like a person.</b> The odds in words, a second opinion from a check model and what mattered most.</span></div>
 </div>
 </div></section>
 
-<section class="band alt" id="pending"><div class="wrap">
-<p class="kicker">Still to come</p>
-<h2>Pending parts</h2>
-<div class="two">
-<div class="pending"><b>Pending</b><p>A harder routing test written by someone who has not seen the router, with more questions where the prediction is implied rather than asked. On day 1 the routers got only a third to a half of those right.</p></div>
-<div class="pending"><b>Pending</b><p>TabPFN-4's own measure of what mattered. Its accuracy on the same weeks is in the results tab.</p></div>
-<div class="pending"><b>Pending</b><p>A second table, a toy workshop's stock, to show Sprig isn't built for shelters only.</p></div>
-<div class="pending"><b>Pending</b><p>Three-minute video and the public repository with a one-command run.</p></div>
-</div>
-</div></section>
+
 </div>
 <section class="band alt"><div class="wrap"><footer>
-<p>An entry for Prior Labs' Advent of TabPFN, door "Best Predictive Agent". Shelter data: Austin Animal Center intakes and outcomes, City of Austin Open Data, downloaded 13 December 2026 (records to 5 May 2025). Sonoma County Animal Shelter Intake and Outcome, Sonoma County Open Data, downloaded 13 December 2026 (records to 11 December 2026). The code and a one-command rebuild will be linked here when the repository is public.</p>
+<p>An entry for Prior Labs' Advent of TabPFN, door "Best Predictive Agent". Shelter data: Austin Animal Center intakes and outcomes, City of Austin Open Data, downloaded 13 December 2026 (records to 5 May 2025). Sonoma County Animal Shelter Intake and Outcome, Sonoma County Open Data, downloaded 13 December 2026 (records to 11 December 2026) and again on 29 December to grade the forecast. The code and a one-command run are in the repository linked below.</p>
 </footer></div></section></main><div class="end">Winter Almanac &nbsp; / &nbsp; Advent of TabPFN · December 2026 &nbsp; / &nbsp; <a href="https://github.com/WeBuildDatabases/tabpfn-advent-sprig-agent" style="color:inherit">Code and data on GitHub</a></div>
 <script>
 function choose(){let dest=document.getElementById(location.hash.slice(1)),active=dest?.closest('.view')||document.querySelector('.view');
@@ -471,9 +471,9 @@ const REQ={
 2:'<b>Request to TabPFN-4.</b> Predict: adopted within 14 days, by Christmas. Rows to score: 1 (Gordo, A410735). Learning from 101,191 past animal-weeks, 12 columns. Spay/neuter status, names and intake condition are left out, because Sonoma fills them in after an animal leaves.',
 5:'<b>Request to TabPFN-4.</b> Predict: adopted within 14 days, by Christmas. Rows to score: 102 dogs in care on 11 Dec 2026. Learning from 101,191 past animal-weeks, 12 columns. Spay/neuter status, names and intake condition are left out, because Sonoma fills them in after an animal leaves. Returns them ranked by odds.'};
 const RES={
-0:'<b>TabPFN-4: 49% chance</b> Lanxton is adopted by Christmas, higher than nearly nine in ten animals in care (median 17%). In past Decembers TabPFN-4 ran high, so read this as a ranking more than exact odds. <b>We grade it on 26 December.</b>',
-2:'<b>TabPFN-4: 12% chance</b> Gordo is adopted by Christmas, about the middle of the shelter. A long stay alone doesn\'t sink his odds. <b>We grade it on 26 December.</b>',
-5:'<b>TabPFN-4\'s top three:</b> three Parson Russell terrier mix puppies who came in together (55%, 53%, 53%). Next come a Chihuahua mix puppy (50%) and an Australian cattle dog mix puppy (49%). <b>We grade the list on 26 December.</b>'};
+0:'<b>TabPFN-4: 49% chance</b> Lanxton is adopted by Christmas, higher than nearly nine in ten animals in care (median 17%). In past Decembers TabPFN-4 ran high, so read this as a ranking more than exact odds.',
+2:'<b>TabPFN-4: 12% chance</b> Gordo is adopted by Christmas, about the middle of the shelter. A long stay alone doesn\'t sink his odds.',
+5:'<b>TabPFN-4\'s top three:</b> three Parson Russell terrier mix puppies who came in together (55%, 53%, 53%). Next come a Chihuahua mix puppy (50%) and an Australian cattle dog mix puppy (49%).'};
 const sel={value:'0'};const TAG={0:'A forecast',1:'A count',2:'An animal ID',3:'A date that has passed',4:'A vague one',5:'A ranking'};
 const qs=$('qs');PICK.forEach(i=>{const b=document.createElement('button');b.type='button';b.dataset.id=i;b.innerHTML='<small>'+TAG[i]+'</small>';b.append(D[i].q);b.onclick=()=>{sel.value=String(i);ask()};qs.append(b)});
 const dog=$('dog'),sign=$('sign'),ver=$('verdict'),motion=matchMedia('(prefers-reduced-motion: reduce)');
@@ -542,4 +542,24 @@ async function ask(){
  $('reason').textContent=d.f+' · Jev confidence '+Math.round(d.jc*100)+'% · Final route by '+(d.by==='jev'?'Jev':'Claude')+(route==='predict'?' · Forecast by TabPFN-4':'')+'. '+check;
 }
 reset();
+}</script><script>{
+// one row per animal: TabPFN-4 odds in %, what happened (0 still in care, 1 adopted, 2 left another way), day in December, name
+const G=[[74.34,1,12],[68.11,2,24],[66.75,1,19],[64.64,2,24],[63.28,1,18],[62.62,1,23],[61.97,2,24],[60.8,2,24],[60.8,2,24],[57.94,0,0],[54.79,0,0],[54.03,0,0],[53.49,0,0],[53.49,0,0],[53.47,2,17],[52.97,0,0],[50.47,2,15],[49.27,0,0],[48.87,0,0,"Lanxton"],[47.39,0,0],[46.57,0,0],[46.57,0,0],[46.46,1,15],[45.02,2,24],[44.1,2,24],[43.34,0,0],[43.33,0,0],[43.21,2,24],[43.13,2,24],[41.98,1,15],[40.5,1,19],[38.41,2,24],[36.48,1,12],[36.48,0,0],[36.48,0,0],[33.37,1,22],[32.88,1,23],[32.15,2,24],[32.03,0,0],[32.03,2,17],[32.03,2,17],[32.03,0,0],[31.77,2,17],[31.77,2,17],[31.1,1,12],[30.63,2,24],[30.49,1,19],[30.49,1,19],[30.14,0,0],[30.05,2,17],[29.6,2,17],[28.74,0,0],[28.56,2,24],[28.47,1,23],[28.35,1,23],[27.92,0,0],[27.83,1,12],[27.64,2,24],[27.31,0,0],[27.24,0,0],[27.0,0,0],[25.75,0,0],[25.15,1,17],[24.3,0,0],[23.61,0,0],[23.02,1,22],[22.76,1,12],[22.6,2,17],[22.53,0,0],[22.02,2,19],[21.07,2,19],[20.44,1,23],[20.33,0,0],[19.87,0,0],[19.85,2,24],[19.54,0,0],[18.79,0,0],[17.79,1,17],[17.37,0,0],[17.34,1,16],[17.3,0,0],[16.62,0,0],[16.6,1,15],[16.58,1,19],[15.43,0,0],[15.11,0,0],[14.86,2,24],[13.48,0,0],[13.43,0,0],[13.0,0,0],[12.5,2,24],[12.23,0,0],[11.8,0,0,"Gordo"],[11.27,1,12],[11.06,1,22],[10.87,2,18],[10.84,0,0],[10.37,0,0],[10.26,1,18],[10.09,2,19],[9.95,1,17],[9.66,0,0],[9.61,0,0],[9.52,0,0],[9.33,0,0],[9.23,0,0],[9.19,0,0],[8.91,1,16],[8.64,0,0],[8.05,0,0],[7.45,1,15],[7.32,0,0],[6.83,0,0],[6.76,0,0],[6.7,2,16],[6.16,0,0],[5.93,0,0],[5.01,2,24],[4.87,2,12],[4.43,2,22],[4.35,0,0],[4.21,2,22],[3.88,0,0],[3.64,0,0],[3.64,0,0],[3.51,0,0],[3.41,0,0],[3.32,0,0],[2.73,2,19],[2.67,0,0],[2.39,0,0],[1.8,0,0],[1.7,0,0],[1.56,0,0],[1.49,2,17],[1.31,0,0],[1.28,0,0],[1.27,2,24],[1.06,0,0],[1.06,0,0],[0.73,2,12],[0.7,0,0],[0.69,0,0],[0.65,0,0],[0.58,0,0],[0.47,0,0],[0.47,2,12],[0.45,2,15],[0.44,0,0],[0.38,0,0],[0.35,0,0],[0.3,0,0],[0.25,0,0],[0.24,2,16],[0.21,0,0],[0.12,0,0],[0.04,2,18],[0.03,0,0],[0.03,2,16],[0.03,0,0],[0.02,0,0],[0.02,0,0],[0.01,2,24],[0.01,0,0],[0.01,0,0]];
+const $=id=>document.getElementById(id),svg=$('dots'),R=6.7,X=p=>58+p*10.6,mid=16.59,placed=[];
+const el=(n,a,t)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',n);for(const k in a)e.setAttribute(k,a[k]);if(t)e.textContent=t;svg.append(e);return e};
+el('line',{x1:20,x2:880,y1:290,y2:290,stroke:'#8aa397'});
+for(const v of [0,20,40,60])el('text',{x:X(v),y:312,'text-anchor':'middle'},v+'%');
+el('text',{x:880,y:312,'text-anchor':'end'},'TabPFN-4 odds');
+el('line',{x1:X(mid),x2:X(mid),y1:14,y2:290,stroke:'#a32b29','stroke-dasharray':'5 5'});
+const lo=el('text',{x:X(mid)-12,y:28,'text-anchor':'end',class:'hd'}),hi=el('text',{x:X(mid)+12,y:28,class:'hd'});
+const dots=G.slice().sort((a,b)=>a[0]-b[0]).map(g=>{const x=X(g[0]);let y=290-R-3,at;
+ // stack upward and nudge sideways by at most 1.5 points so crowded odds stay readable
+ for(;at===undefined;y-=1)at=[0,3,-3,6,-6,9,-9,12,-12,16,-16].map(k=>x+k).find(u=>!placed.some(q=>(q[0]-u)**2+(q[1]-y)**2<(2*R+1.4)**2)&&(u<X(mid))===(g[0]<mid));
+ y+=1;placed.push([at,y]);return[g,el('circle',{cx:at,cy:y,r:R}),at,y]});
+const lan=dots.find(q=>q[0][3]==='Lanxton');el('line',{x1:lan[2],x2:lan[2],y1:lan[3]-8,y2:lan[3]-74,stroke:'#143e33',id:'lanl'});el('text',{x:lan[2],y:lan[3]-82,'text-anchor':'middle',class:'hd',id:'lant'},'Lanxton');
+function show(){const d=+$('gday').value;let n=0,a=0;
+ dots.forEach(([g,c])=>{const k=g[1]&&g[2]<=d?g[1]:0;c.setAttribute('class',['wt','ad','ot'][k]);if(k===1){n++;if(g[0]<mid)a++}});
+ $('glab').textContent=d+' December';$('gn').textContent=n;
+ lo.textContent='Bottom half: '+a+' of 82';hi.textContent='Top half: '+(n-a)+' of 83'}
+$('gday').addEventListener('input',show);show();
 }</script></body></html>

@@ -22,6 +22,7 @@ Real routing decisions on Sonoma County's shelter data, which runs through 11 De
 
 - **Routing:** 90% right on 77 labelled questions (69 of 77), with Claude called on only 34 of them. Claude alone scored 91%, so the hybrid keeps the accuracy with less than half the Claude calls.
 - **Forecasting:** on two years TabPFN-4 never saw (Dec 2024 to Nov 2026), it ranked animals by their chance of adoption within 14 days with an AUC of **0.761**, level with a tuned LightGBM (0.758).
+- **Christmas 2026, graded:** Sprig forecast every waiting animal on 11 December. TabPFN-4 expected about 35 adoptions among 165 animals by Christmas. 30 happened. The top half of its list had 23 and the bottom half had 7. The lowest quarter had none. It ran too hot at the very top. Its top three dogs were all still in care on 29 December. So was Lanxton.
 
 ## Run it
 
@@ -50,7 +51,7 @@ Options:
 - `--json` prints the full trace: the data check, Jev's confidence, Claude's reason, the SQL or forecast set-up, and the answer.
 - Forecasts are cached in `.sprig_cache/`, so asking the same question of the same file again costs no TabPFN credits. Routing and the answer still call Jev and Claude.
 
-The Sonoma feed updates daily, so animals in the examples (like Lanxton) will leave the shelter and the answers will change. Names in this README are as of 11 Dec 2026. The forecast Sprig made that day for every waiting animal is in [`sample_output/christmas2026_forecast.csv`](sample_output/christmas2026_forecast.csv).
+The Sonoma feed updates daily, so animals in the examples (like Lanxton) will leave the shelter and the answers will change. Names in this README are as of 11 Dec 2026. The forecast Sprig made that day for every waiting animal is in [`sample_output/christmas2026_forecast.csv`](sample_output/christmas2026_forecast.csv). What happened next is in [`sample_output/christmas2026_graded.csv`](sample_output/christmas2026_graded.csv).
 
 ## What happens to a question
 
@@ -103,6 +104,22 @@ Through the official `tabpfn-client` Python SDK, which serves TabPFN-4 with cate
 
 AUC is the chance that a randomly picked adopted animal is ranked above one that wasn't (0.5 is a coin flip). Brier skill is how much better the probabilities are than always guessing the average adoption rate; higher is better. TabPFN-4 ranks slightly better, but LightGBM's probabilities are better calibrated: TabPFN-4 predicted 3,360 adoptions in the test period and 2,585 happened. So Sprig presents TabPFN-4's odds as a ranking.
 
+**Christmas 2026** ([`sample_output/grade_christmas.py`](sample_output/grade_christmas.py)). The forecast from 11 December graded against Sonoma's table as downloaded on 29 December. It covers the 165 animals really in care. 13 more records belong to animals that had already died.
+
+| Animals by TabPFN-4's odds | In care | Expected | Adopted |
+|---|---|---|---|
+| Highest quarter | 42 | 20.2 | 10 |
+| Second quarter | 41 | 10.1 | 13 |
+| Third quarter | 41 | 3.8 | 7 |
+| Lowest quarter | 41 | 0.4 | 0 |
+
+AUC was 0.69 for both TabPFN-4 and LightGBM. That is below the two-year test. The latest outcome in the download is from 24 December, so late entries could still change a few. To rerun the grade for free:
+
+```
+python fetch_sonoma.py
+python sample_output/grade_christmas.py data_sonoma.csv
+```
+
 **Leaks we found and removed.** Our first run scored an AUC of 0.81, which was too good. Sonoma fills in spay/neuter status, staff-given names and intake condition after an animal leaves, so those columns gave the answer away. Sprig now leaves them out. Missing birth dates still carry a small signal, but removing age entirely made the model worse (AUC 0.70, in [`sonoma_backtest/result_no_age.json`](sonoma_backtest/result_no_age.json)).
 
 **First test on Austin** ([`austin_first_run/`](austin_first_run/)). Before Sonoma, we tried Austin Animal Center data with a 7-day horizon: TabPFN-4 AUC 0.721 against LightGBM 0.733.
@@ -122,12 +139,12 @@ The forecast path handles stay-style tables: a start date, an end date that is b
 | `routing/` | The 77-question routing test and its scores |
 | `sonoma_backtest/` | The two-year forecast test |
 | `austin_first_run/` | The first TabPFN-4 run, on Austin data |
-| `sample_output/` | Saved routing traces and the 11 Dec 2026 Christmas forecast |
+| `sample_output/` | Saved routing traces, the 11 Dec 2026 Christmas forecast and its grade |
 | `docs/` | The demo page (served by GitHub Pages), the video script, images |
 
 ## Video
 
-Video link coming soon. The script and shot list are in [`docs/video-script.md`](docs/video-script.md).
+Video link coming soon. The narration is in [`docs/video-script.md`](docs/video-script.md).
 
 ## Data
 
