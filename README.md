@@ -2,7 +2,7 @@
 
 Ask a question about a shelter's records. Sprig decides whether the answer is already in the table or has to be forecast, and hands forecasts to **TabPFN-4**.
 
-**[Watch the 3-minute video](#video)** · **[Try the demo page](https://webuilddatabases.github.io/tabpfn-advent-sprig-agent/)** · Entry for the Prior Labs Advent of TabPFN, door 10 (Best Predictive Agent)
+**[Watch the 3-minute video](https://youtu.be/PLXAyQBSKVc)** · **[Try the demo page](https://webuilddatabases.github.io/tabpfn-advent-sprig-agent/)** · Entry for the Prior Labs Advent of TabPFN, door 10 (Best Predictive Agent)
 
 ![Spot carries the question "Will Lanxton be adopted before Christmas?" from Start to Jev to TabPFN-4 to the answer](docs/walkthrough.gif)
 
@@ -144,7 +144,7 @@ The forecast path handles stay-style tables: a start date, an end date that is b
 
 ## Video
 
-Video link coming soon. The narration is in [`docs/video-script.md`](docs/video-script.md).
+[Watch it on YouTube](https://youtu.be/PLXAyQBSKVc) (3 minutes). The narration is in [`docs/video-script.md`](docs/video-script.md).
 
 ## Data
 
